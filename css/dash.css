@@ -1381,3 +1381,51 @@
     font-weight: 500;
     letter-spacing: 0;
 }
+
+/* --- Review notes (Artur): more air in the feed, calmer icons, support card ---- */
+/* Activity rows: +30% vertical air */
+.account-page .dash-feed .dash-row { padding-block: 13px; }
+.dash-row__icon { box-shadow: none; }
+
+/* Coloured cards don't need the hairline border (it reads as a dark line on green) */
+.account-page .dash-card--green,
+.account-page .dash-mix:not(.dash-mix--spend) { border-color: transparent; }
+
+/* Support: no "Online" text — a blinking dot sits on the chat icon instead */
+.account-page .dash-help__who .dash-help__status { display: none; }
+.account-page .dash-help__who { padding-right: 0; }
+.dash-help__icon svg { animation: none; }
+.dash-help__icon::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -1px;
+    width: 9px;
+    height: 9px;
+    border: 2px solid #2e9c2a;
+    border-radius: 50%;
+    background: #fff;
+    animation: dash-support-blink 1.8s ease-in-out infinite;
+}
+
+/* Support buttons: roomier pills, white "Track order", outlined "Contact us" */
+.account-page .dash-help__actions .dash-pill {
+    min-height: 44px;
+    padding-inline: 22px;
+    font-size: 13px;
+}
+.account-page .dash-help__actions .dash-pill--dark {
+    background: #fff;
+    color: var(--d-ink);
+}
+.account-page .dash-help__actions .dash-pill--dark:hover { background: #f1f6ee; }
+.account-page .dash-help__actions .dash-pill:not(.dash-pill--dark) {
+    background: transparent;
+    color: #fff;
+    box-shadow: inset 0 0 0 1.5px #fff;
+}
+.account-page .dash-help__actions .dash-pill:not(.dash-pill--dark):hover { background: rgb(255 255 255 / 12%); }
+
+@media (prefers-reduced-motion: reduce) {
+    .dash-help__icon::after { animation: none; }
+}
