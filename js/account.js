@@ -23,14 +23,16 @@
   };
 
   const params = new URLSearchParams(location.search);
-  const partner = params.get('account') === 'partner';
-  const accountPath = partner ? 'partner-account.html' : 'account.html';
+  const account = params.get('account');
+  const partner = account === 'partner' || account === 'partner-program';
+  const accountPath = account === 'partner-program' ? 'partner-program.html'
+    : partner ? 'partner-account.html' : 'account.html';
 
   if (root.hasAttribute('data-auth-page')) {
     const tab = params.get('tab');
     root.querySelectorAll('[data-auth-link]').forEach((link) => {
       const url = new URL(link.href);
-      if (partner) url.searchParams.set('account', 'partner');
+      if (partner) url.searchParams.set('account', account);
       if (tab) url.searchParams.set('tab', tab);
       link.href = url.href;
     });
@@ -62,7 +64,8 @@
   }
 
   const loginURL = new URL('login.html', location.href);
-  if (location.pathname.endsWith('/partner-account.html')) loginURL.searchParams.set('account', 'partner');
+  if (root.hasAttribute('data-partner-program')) loginURL.searchParams.set('account', 'partner-program');
+  else if (location.pathname.endsWith('/partner-account.html')) loginURL.searchParams.set('account', 'partner');
   const goToLogin = () => location.replace(loginURL);
 
   const showView = (name) => {

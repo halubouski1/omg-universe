@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/vendor/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/account.css">
+    <link rel="stylesheet" href="css/dash.css">
+    <link rel="stylesheet" href="css/partner-program.css">
+    <title>Partner program — OMG Universe</title>
+</head>
+<body class="page-light account-page partner-program-page">
+
+<header class="header header--dark">
+    <a class="header__brand" href="index.html" aria-label="OMG Universe — home">
+        <img class="header__logo" src="assets/icons/logo.svg" alt="OMG" width="68" height="40">
+    </a>
+
+    <div class="header__tools">
+        <div class="header__tools-wrapper">
+            <a class="header__icon-btn" href="#" aria-label="Search">
+                <img src="assets/icons/search.svg" alt="" width="19" height="19">
+            </a>
+            <a class="header__icon-btn" href="account.html" aria-label="My account">
+                <img src="assets/icons/account.svg" alt="" width="19" height="19">
+            </a>
+            <a class="header__icon-btn" href="favorites.html" aria-label="Wishlist">
+                <img src="assets/icons/favorites.svg" alt="" width="19" height="19">
+            </a>
+            <a class="header__icon-btn" href="cart.html" aria-label="Shopping bag">
+                <img src="assets/icons/cart.svg" alt="" width="18" height="18">
+            </a>
+        </div>
+        <button class="header__menu-btn" type="button" aria-label="Open menu" aria-controls="site-menu" data-popup-open="site-menu">
+            <img src="assets/icons/burger.svg" alt="" width="17" height="9">
+        </button>
+    </div>
+</header>
+
+<main>
+    <section class="acc" aria-label="Partner program" data-acc data-partner-program>
+        <div class="acc__inner">
+
+            <div class="dash" data-acc-view="cabinet" hidden>
+                <aside class="dash__side">
+                    <nav class="acc__nav dash__nav" aria-label="Account">
+                        <p class="dash__group">Partner program</p>
+                        <button class="acc__tab dash__link is-active" type="button" data-acc-tab="overview"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h6v6H3zM11 3h6v6h-6zM3 11h6v6H3zM11 11h6v6h-6z"/></svg>Overview</button>
+                        <button class="acc__tab dash__link" type="button" data-acc-tab="code-orders"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h12l-1 10H5L4 7z"/><path d="M7 7V5a3 3 0 0 1 6 0v2"/></svg>Orders by my code</button>
+                        <button class="acc__tab dash__link" type="button" data-acc-tab="history"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 5 3 9l4 4"/><path d="M3 9h9a5 5 0 0 1 0 10H8"/></svg>Credit history</button>
+                        <p class="dash__group">Account</p>
+                        <button class="acc__tab dash__link" type="button" data-acc-tab="checkout"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 0 0 4v4h14v-4a2 2 0 0 1 0-4V3H3z"/><path d="M8 3v12" stroke-dasharray="2 2"/></svg>Checkout</button>
+                        <button class="acc__tab dash__link" type="button" data-acc-tab="rules"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="6.5" r="3.5"/><path d="M3 18a7 7 0 0 1 14 0"/></svg>Program rules</button>
+                        <a class="dash__link" href="partner-account.html">Partner account</a>
+                    </nav>
+                    <div class="dash__user">
+                        <span class="dash__avatar" aria-hidden="true">M</span>
+                        <span class="dash__who"><b>Maria Ivanova</b><span>maria@example.com</span></span>
+                        <button class="dash__logout" type="button" data-acc-logout aria-label="Log out"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H4v12h4"/><path d="M12 6l4 4-4 4M16 10H8"/></svg></button>
+                    </div>
+                </aside>
+
+                <div class="dash__main">
+                    <div class="dash__head">
+                        <div>
+                            <p class="dash__label">Partner account</p>
+                            <h1 class="dash__hello"><span data-dash-hello>Good morning</span>, Maria</h1>
+                            <p class="dash__date" data-dash-date>Here’s your account on Wednesday, 26 November.</p>
+                        </div>
+                        <div class="dash__actions">
+                            <label class="partner-field">Demo account state
+                                <select data-partner-state>
+                                    <option value="active">Active partner</option>
+                                    <option value="new">New partner</option>
+                                    <option value="pending">Application under review</option>
+                                    <option value="rejected">Application declined</option>
+                                    <option value="suspended">Participation suspended</option>
+                                </select>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="dash-card partner-state" data-partner-notice role="status" hidden></div>
+                    <div data-partner-content>
+                        <section class="acc__panel dash__panel partner-overview" data-acc-panel="overview" aria-label="Partner program overview">
+                            <div class="dash__top">
+                                <article class="dash-card dash-card--green dash-mix">
+                                    <h2 class="dash-card__title">OMG Credit</h2>
+                                    <div>
+                                        <p class="dash-card__label">Available</p>
+                                        <p class="dash-big" data-credit="available">€0.00</p>
+                                    </div>
+                                    <dl class="partner-balance">
+                                        <div><dt>Pending</dt><dd data-credit="pending"></dd></div>
+                                        <div><dt>Used</dt><dd data-credit="used"></dd></div>
+                                        <div><dt>Total earned</dt><dd data-credit="earned"></dd></div>
+                                    </dl>
+                                    <p class="dash-card__note">Pending until payment and the end of the 14-day return period.</p>
+                                </article>
+                                <article class="dash-card partner-share">
+                                    <h2 class="dash-card__title">Share and earn</h2>
+                                    <div class="partner-share__field">
+                                            <p class="dash-card__label">Your promo code</p>
+                                            <div class="dash-copy"><span class="dash-copy__code">MARIA10</span><button class="dash-copy__btn" type="button" data-partner-copy="code">Copy code</button></div>
+                                    </div>
+                                    <div class="partner-share__field">
+                                            <p class="dash-card__label">Referral link</p>
+                                            <div class="dash-copy"><span class="dash-copy__link" title="https://omg-pmu.eu/?ref=MARIA10">https://omg-pmu.eu/?ref=MARIA10</span><button class="dash-copy__btn" type="button" data-partner-copy="link">Copy link</button></div>
+                                    </div>
+                                </article>
+                                <article class="dash-card dash-chart">
+                                    <h2 class="dash-card__title">Monthly credit earned</h2>
+                                    <p class="dash-chart__range" data-partner-period></p>
+                                    <div class="dash-dots" data-partner-chart aria-hidden="true"></div>
+                                    <div class="dash-chart__foot" data-partner-chart-labels aria-hidden="true"></div>
+                                    <details class="partner-chart-details"><summary>View monthly amounts</summary><ul data-partner-months></ul></details>
+                                </article>
+                            </div>
+                            <div class="partner-overview__lower">
+                                <article class="dash-card partner-how">
+                                    <div class="partner-how__head">
+                                        <h2 class="dash-card__title">How it works</h2>
+                                        <a class="partner-text-link" href="#rules">Read full program rules</a>
+                                    </div>
+                                    <ol class="partner-steps">
+                                        <li><span class="partner-step__icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></span><div><b>Share your link</b><span>Shoppers get 10% off eligible orders.</span></div></li>
+                                        <li><span class="partner-step__icon" aria-hidden="true">%</span><div><b>Earn 5% OMG Credit</b><span>Available after payment and the 14-day return period.</span></div></li>
+                                        <li><span class="partner-step__icon" aria-hidden="true">€</span><div><b>Use credit at checkout</b><span>€1 of credit gives €1 off eligible products.</span></div></li>
+                                    </ol>
+                                    <ul class="partner-terms" aria-label="Key restrictions">
+                                        <li>Valid for 12 months</li><li>Regular-price retail only</li><li>No credit on own orders</li>
+                                    </ul>
+                                </article>
+                                <div class="partner-overview__aside">
+                                    <article class="dash-card partner-expiry" data-partner-expiry hidden>
+                                        <h2 class="dash-card__title">Credit expiring<br>within 30 days</h2>
+                                        <p class="partner-expiry__amount" data-credit="expiring"></p>
+                                        <p>Expires on <strong data-credit-expiry></strong></p>
+                                    </article>
+                                    <div class="partner-quick">
+                                        <button class="dash-card partner-quick__action" type="button" data-acc-go="code-orders">
+                                            <span class="partner-quick__icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="14" height="12" rx="2"/><path d="M3 9h14M8 12h4"/></svg></span>
+                                            <span class="partner-quick__label">Orders by my code</span>
+                                            <svg class="partner-quick__arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></button>
+                                        <button class="dash-card partner-quick__action" type="button" data-acc-go="checkout">
+                                            <span class="partner-quick__icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="15" height="11" rx="2"/><path d="M3 9h14M6 13h4"/></svg></span>
+                                            <span class="partner-quick__label">Use my OMG Credit</span>
+                                            <svg class="partner-quick__arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="acc__panel" data-acc-panel="code-orders" aria-label="Orders by my code" hidden>
+                            <article class="dash-card">
+                                <h2 class="dash-card__title">Orders by my code</h2>
+                                <ul class="partner-terms partner-note" aria-label="Credit calculation"><li>5% credit</li><li>After 10% discount</li><li>Excludes VAT and shipping</li></ul>
+                                <div class="partner-filters">
+                                    <label class="partner-field"><span id="partner-order-status-label">Status</span><select data-order-status aria-labelledby="partner-order-status-label">
+                                        <option value="">All statuses</option><option>Pending</option><option>Available</option><option>Reduced</option><option>Cancelled</option><option>Under review</option>
+                                    </select></label>
+                                    <label class="partner-field"><span id="partner-order-period-label">Period</span><select data-order-period aria-labelledby="partner-order-period-label">
+                                        <option value="">All time</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last 12 months</option>
+                                    </select></label>
+                                </div>
+                                <div class="acc__table-wrap" data-orders-table><table>
+                                    <thead><tr><th>Order</th><th>Date</th><th class="is-num">Eligible amount</th><th class="is-num">My credit</th><th>Status</th></tr></thead>
+                                    <tbody data-partner-orders></tbody>
+                                </table></div>
+                                <div class="partner-empty" data-orders-empty hidden>
+                                    <p>No orders match this view.</p>
+                                    <button type="button" class="dash-pill dash-pill--dark" data-partner-copy="link">Copy referral link</button>
+                                </div>
+                            </article>
+                        </section>
+
+                        <section class="acc__panel" data-acc-panel="history" aria-label="Credit history" hidden>
+                            <article class="dash-card">
+                                <h2 class="dash-card__title">Credit history</h2>
+                                <div class="partner-filters">
+                                    <label class="partner-field"><span id="partner-operation-type-label">Operation</span><select data-operation-type aria-labelledby="partner-operation-type-label">
+                                        <option value="">All operations</option><option>Credit earned</option><option>Used in order</option><option>Expired</option><option>Restored after return</option><option>Reduced after return</option><option>Manual adjustment</option>
+                                    </select></label>
+                                </div>
+                                <div class="acc__table-wrap" data-history-table><table>
+                                    <thead><tr><th>Date</th><th>Operation</th><th class="is-num">Amount</th><th>Valid until</th><th class="is-num">Balance</th></tr></thead>
+                                    <tbody data-partner-history></tbody>
+                                </table></div>
+                                <p class="partner-empty" data-history-empty hidden>No operations match this view.</p>
+                            </article>
+                        </section>
+
+                        <section class="acc__panel" data-acc-panel="checkout" aria-label="Checkout" hidden>
+                            <article class="dash-card partner-checkout">
+                                <div class="partner-checkout__head">
+                                    <h2 class="dash-card__title">OMG Credit at checkout</h2>
+                                    <p class="dash-card__label">Demo cart</p>
+                                </div>
+                                <div class="partner-checkout__grid">
+                                    <section class="partner-checkout__wallet" aria-label="OMG Credit balance">
+                                        <div class="partner-checkout__balance">
+                                            <div><p>Available credit</p><strong data-checkout-available></strong></div>
+                                            <span class="partner-checkout__icon" aria-hidden="true"><svg viewBox="0 0 20 20" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6V5a2 2 0 0 1 2-2h9M3 6h13a1 1 0 0 1 1 1v9H5a2 2 0 0 1-2-2V6Zm14 3h-4a2 2 0 1 0 0 4h4m-4-2h.01"/></svg></span>
+                                        </div>
+                                        <div class="partner-credit-box">
+                                            <label class="partner-check"><input type="checkbox" role="switch" data-use-credit aria-describedby="partner-checkout-note"> Use my OMG Credit</label>
+                                            <p id="partner-checkout-note" class="acc__text" role="status">Credit can be applied to eligible products in this cart.</p>
+                                        </div>
+                                    </section>
+                                    <section class="partner-checkout__summary" aria-labelledby="partner-cart-summary">
+                                        <h3 id="partner-cart-summary">Cart summary</h3>
+                                        <dl class="partner-totals">
+                                            <div><dt>Eligible products</dt><dd>€22.00</dd></div>
+                                            <div><dt>Excluded products and shipping</dt><dd>€15.00</dd></div>
+                                            <div class="partner-checkout__deduction"><dt>Credit to use</dt><dd data-checkout-used></dd></div>
+                                        </dl>
+                                        <label class="partner-check partner-checkout__promo"><input type="checkbox" data-demo-promo> Apply promo code to the demo cart</label>
+                                    </section>
+                                </div>
+                                <ul class="partner-terms" aria-label="Checkout restrictions"><li>€1 credit = €1 off</li><li>Regular-price retail only</li><li>Excludes shipping</li></ul>
+                            </article>
+                        </section>
+                    </div>
+
+                    <section class="acc__panel" data-acc-panel="rules" aria-label="Program rules" hidden>
+                        <article class="dash-card partner-rules">
+                            <h2 class="dash-card__title">Partner program rules</h2>
+                            <div class="partner-rules__grid">
+                                <section><span class="partner-rule__icon"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11V4h7l7 7-7 7Z"/><circle cx="7" cy="8" r="1"/></svg></span><h3>Referral discount</h3><p>Shoppers get 10% off eligible orders.</p><p>Promotions, sales and B2B are excluded. Your own orders do not count.</p></section>
+                                <section><span class="partner-rule__icon"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 15 5-5 3 3 6-7m-5 0h5v5"/></svg></span><h3>Earning credit</h3><p>Earn 5% of the eligible amount after the 10% discount, excluding VAT and shipping.</p><p>Credit unlocks after payment and a 14-day return period.</p></section>
+                                <section><span class="partner-rule__icon"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4 3 7l3 3M3 7h9a5 5 0 0 1 0 10H7"/></svg></span><h3>Returns and review</h3><p>Partial returns can reduce credit. Cancelled orders earn no credit.</p><p>Check the order status for transactions under review.</p></section>
+                                <section><span class="partner-rule__icon"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l3 2"/></svg></span><h3>Credit expiry</h3><p>Available credit lasts 12 months. See upcoming expiry dates in Overview.</p></section>
+                                <section><span class="partner-rule__icon"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="11" rx="2"/><path d="M3 9h14M6 13h3"/></svg></span><h3>Using credit</h3><p>€1 of credit gives €1 off regular-price products.</p><p>Credit excludes promotions, markdowns, B2B and shipping. It cannot be combined with a promo code.</p></section>
+                            </div>
+                        </article>
+                    </section>
+                    <p class="partner-copy-feedback" data-partner-feedback role="status" hidden></p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="footer__card">
+        <div class="footer__nav">
+            <nav class="footer__group" aria-labelledby="footer-pages">
+                <p class="footer__label" id="footer-pages">Pages</p>
+                <ul class="footer__links">
+                        <li data-aos="fade-up" data-aos-delay="0"><a class="footer__link" href="catalog.html">Products</a></li>
+                        <li data-aos="fade-up" data-aos-delay="70"><a class="footer__link" href="course.html">Classes</a></li>
+                        <li data-aos="fade-up" data-aos-delay="140"><a class="footer__link" href="pigments.html">Pigments</a></li>
+                        <li data-aos="fade-up" data-aos-delay="140"><a class="footer__link" href="pencils.html">Pencils</a></li>
+                        <li data-aos="fade-up" data-aos-delay="210"><a class="footer__link" href="needles.html">Needles</a></li>
+                        <li data-aos="fade-up" data-aos-delay="280"><a class="footer__link" href="partners.html">Partners</a></li>
+                </ul>
+            </nav>
+            <nav class="footer__group footer__group--end" aria-labelledby="footer-follow">
+                <p class="footer__label" id="footer-follow">Follow us</p>
+                <ul class="footer__links">
+                        <li data-aos="fade-up" data-aos-delay="0"><a class="footer__link" href="#">Instagram</a></li>
+                        <li data-aos="fade-up" data-aos-delay="70"><a class="footer__link" href="#">YouTube</a></li>
+                        <li data-aos="fade-up" data-aos-delay="140"><a class="footer__link" href="#">WhatsApp</a></li>
+                        <li data-aos="fade-up" data-aos-delay="210"><a class="footer__link" href="#">Telegram</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <hr class="footer__divider">
+
+        <div class="footer__contacts" id="contacts" data-aos="fade-up">
+            <div class="footer__contact">
+                <p class="footer__contact-label">Phone Number <img class="footer__star" src="assets/icons/footer-label-star.svg" alt="" width="19" height="19"></p>
+                <a class="footer__contact-value" href="tel:+3732311113131">+373 (231)-111-31-31</a>
+            </div>
+            <div class="footer__contact footer__contact--end">
+                <p class="footer__contact-label">office <img class="footer__star" src="assets/icons/footer-label-star.svg" alt="" width="19" height="19"></p>
+                <address class="footer__contact-value footer__address">Viige 11, 13516 Tallinn, Estonia Reg</address>
+            </div>
+        </div>
+
+        <button class="footer__to-top" data-aos="zoom-in" data-aos-delay="100" type="button" aria-label="Back to top" data-scroll-top>
+            <img src="assets/icons/footer-arrow-top.svg" alt="" width="14" height="14">
+        </button>
+    </div>
+
+    <div class="footer__bottom">
+        <p class="footer__copy">© 2026</p>
+        <a class="footer__dev" href="#" aria-label="Website development">
+            <img src="assets/icons/dev-logo.svg" alt="" width="160" height="35">
+        </a>
+        <a class="footer__legal" href="privacy.html">Privacy terms</a>
+    </div>
+</footer>
+
+<div class="menu" id="site-menu" role="dialog" aria-modal="true" aria-label="Menu" data-popup data-lenis-prevent>
+    <div class="menu__overlay" data-popup-close></div>
+    <div class="menu__panel">
+        <div class="menu__shape" aria-hidden="true"></div>
+        <button class="menu__close" type="button" aria-label="Close menu" data-popup-close>
+            <img src="assets/icons/close.svg" alt="" width="23" height="23">
+        </button>
+        <a class="menu__logo" href="index.html" aria-label="OMG Universe — home">
+            <img src="assets/icons/logo.svg" alt="" width="136" height="80">
+        </a>
+        <nav class="menu__nav" aria-label="Main">
+            <ul class="menu__links">
+                <li style="--i: 0"><a class="menu__link" href="index.html" data-text="Home"><span class="menu__link-text">Home</span></a></li>
+                <li style="--i: 1"><a class="menu__link" href="course.html" data-text="Online course"><span class="menu__link-text">Online course</span></a></li>
+                <li style="--i: 2"><a class="menu__link" href="catalog.html" data-text="Catalog"><span class="menu__link-text">Catalog</span></a></li>
+                <li style="--i: 3"><a class="menu__link" href="tracking.html" data-text="Track order"><span class="menu__link-text">Track order</span></a></li>
+                <li style="--i: 4"><a class="menu__link" href="partners.html" data-text="Partners"><span class="menu__link-text">Partners</span></a></li>
+                <li style="--i: 5"><a class="menu__link" href="#contacts" data-text="Contact us"><span class="menu__link-text">Contact us</span></a></li>
+            </ul>
+        </nav>
+        <div class="menu__contacts">
+            <div class="footer__contact">
+                <p class="footer__contact-label">Phone Number <img class="footer__star" src="assets/icons/footer-label-star.svg" alt="" width="19" height="19"></p>
+                <a class="footer__contact-value" href="tel:+3732311113131">+373 (231)-111-31-31</a>
+            </div>
+            <div class="footer__contact footer__contact--end">
+                <p class="footer__contact-label">office <img class="footer__star" src="assets/icons/footer-label-star.svg" alt="" width="19" height="19"></p>
+                <address class="footer__contact-value footer__address">Viige 11, 13516 Tallinn, Estonia Reg</address>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/vendor/aos.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/select.js"></script>
+<script src="js/account.js"></script>
+<script src="js/partner-program.js"></script>
+<script src="js/dash.js"></script>
+</body>
+</html>
