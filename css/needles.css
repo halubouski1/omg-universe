@@ -679,3 +679,176 @@
     width: 18px;
     height: 16px;
 }
+
+/* ==========================================================================
+   Magnum card v2 — cartridge standing on the left, title + small copy on
+   the right (same text style as the needle blocks above)
+   ========================================================================== */
+.deck-card--magnum-v .deck-card__glow {
+    left: 27%;
+    width: 1100px;
+}
+
+.deck-card--magnum-v .deck-card__content {
+    display: grid;
+    grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+    align-items: center;
+    padding: calc(var(--deck-body-top) + 60px) 7% calc(var(--deck-body-bottom) + 40px) 4%;
+}
+
+.magnum-v__figure {
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    min-height: 0;
+}
+
+.magnum-v__needle {
+    width: auto;
+    max-width: 100%;
+    height: 100%;
+    max-height: 760px;
+    object-fit: contain;
+    filter: drop-shadow(0 30px 50px rgba(0, 0, 0, .45));
+}
+
+.magnum-v__body {
+    max-width: 640px;
+}
+
+.deck-card--magnum-v .deck-card__title {
+    position: static;
+    max-width: none;
+    margin: 0;
+    font-size: 70px;
+    text-align: left;
+    transform: none;
+}
+
+.magnum-v__lead {
+    margin-top: 36px;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 141%;
+    color: #fff;
+}
+
+.magnum-v__lead span {
+    color: #72d34d;
+}
+
+.magnum-v__text {
+    max-width: 533px;
+    margin-top: 24px;
+    padding-left: 30px;
+    border-left: 2px solid #42b536;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 171%;
+    color: rgba(255, 255, 255, .62);
+}
+
+.magnum-v__facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.magnum-v__facts li {
+    padding: 9px 16px;
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, .85);
+}
+
+.magnum-v__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 28px;
+    margin-top: 40px;
+}
+
+@media (max-width: 1919px) {
+    .deck-card--magnum-v .deck-card__title {
+        font-size: 52px;
+    }
+
+    .magnum-v__lead {
+        margin-top: 26px;
+        font-size: 18px;
+    }
+
+    .magnum-v__actions {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 769px) {
+    .deck-card--magnum-v .deck-card__glow {
+        top: 30%;
+        left: 50%;
+    }
+
+    .deck-card--magnum-v .deck-card__content {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 38%) auto;
+        align-items: start;
+        padding: calc(var(--deck-body-top) + 70px) 24px calc(var(--deck-body-bottom) + 24px);
+        row-gap: 20px;
+    }
+
+    .magnum-v__needle {
+        transform: rotate(0deg);
+    }
+
+    .deck-card--magnum-v .deck-card__title {
+        font-size: 36px;
+    }
+
+    .magnum-v__lead {
+        margin-top: 14px;
+        font-size: 15px;
+    }
+
+    .magnum-v__text {
+        margin-top: 14px;
+        padding-left: 16px;
+        font-size: 13px;
+    }
+
+    .magnum-v__facts {
+        display: none;
+    }
+
+    .magnum-v__actions {
+        gap: 20px;
+        margin-top: 20px;
+    }
+}
+
+.deck-card--magnum-v .deck-card__glow {
+    width: 720px;
+}
+
+.deck--magnum .deck-card--magnum-v .deck-card__title {
+    width: auto;
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 769px) {
+    .deck-card--magnum-v .deck-card__glow {
+        width: 520px;
+        height: 520px;
+    }
+}
+
+.deck-card--magnum-v {
+    overflow: clip;
+}

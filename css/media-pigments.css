@@ -1810,3 +1810,112 @@
         animation: none;
     }
 }
+
+/* ==========================================================================
+   Bundles figures v2 (tube with a lime drop, muse with a chrome UFO): both
+   pictures are already cut at the page edge, so they sit flush on it and
+   scale with the viewport
+   ========================================================================== */
+@media (min-width: 770px) {
+    .bundles__figure--left {
+        top: calc(-141 / 1920 * 100vw);
+        left: 0;
+        width: min(29.5vw, 567px);
+    }
+
+    .bundles__figure--right {
+        top: calc(-80 / 1920 * 100vw);
+        right: 0;
+        width: min(37.7vw, 723px);
+    }
+}
+
+@media (max-width: 769px) {
+    .bundles__figure--left {
+        width: min(44vw, 260px);
+        margin-left: -20px;
+    }
+
+    .bundles__figure--right {
+        width: min(58vw, 360px);
+        margin: 0 -20px 0 0;
+    }
+}
+
+/* ==========================================================================
+   Bundle slider v2 — arrows sit on the sides of the cards (no tab under the
+   row), bottles of the 3- and 5-pigment sets come out at nearly one size
+   ========================================================================== */
+.bundle-slider__base {
+    display: none;
+}
+
+.bundle-slider__nav {
+    position: absolute;
+    z-index: 3;
+    top: 284px;
+    right: 0;
+    left: 0;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0 34px;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.bundle-slider__nav .bundle-slider__arrow {
+    pointer-events: auto;
+    box-shadow: 0 10px 30px rgba(20, 30, 40, .12);
+}
+
+@media (min-width: 1920px) {
+    .bundle-card__image {
+        top: 300px;
+        left: 40px;
+        width: 400px;
+    }
+
+    .bundle-card__image--wide {
+        top: 267px;
+        left: -138px;
+        width: 877px;
+    }
+}
+
+@media (max-width: 1919px) {
+    .bundle-slider__nav {
+        top: 213px;
+        padding: 0 26px;
+    }
+
+}
+
+@media (min-width: 571px) and (max-width: 1919px) {
+    .bundle-card__image {
+        top: 225px;
+        left: 30px;
+        width: 300px;
+    }
+
+    .bundle-card__image--wide {
+        top: 200px;
+        left: -100px;
+        width: 658px;
+    }
+}
+
+@media (max-width: 570px) {
+    .bundle-slider__nav {
+        top: 284px;
+        padding: 0 12px;
+    }
+
+    .bundle-slider .bundle-card__image {
+        bottom: -30px;
+        width: min(96%, 360px);
+    }
+
+    .bundle-slider .bundle-card__image--wide {
+        width: min(132%, 500px);
+    }
+}

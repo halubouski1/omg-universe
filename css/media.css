@@ -699,8 +699,8 @@
         bottom: 0;
         height: 560px;
         background:
-            url('../assets/img/masterclasses-mob-left-bg.png') left bottom / min(370px, 46vw) auto no-repeat,
-            url('../assets/img/masterclasses-mob-right-bg.png') right bottom / min(447px, 52vw) auto no-repeat;
+            url('../assets/img/partner-worldwide-mob-left.png') left bottom / min(300px, 36vw) auto no-repeat,
+            url('../assets/img/partner-worldwide-mob-right.png') right bottom / min(290px, 36vw) auto no-repeat;
     }
 
     /* Text on its own row, the two decorative arrows under it at the edges */
@@ -1094,14 +1094,14 @@
     }
 
     .masterclasses {
-        padding-bottom: 506px;
+        padding-bottom: 400px;
     }
 
     .masterclasses::before {
-        height: 506px;
+        height: 400px;
         background:
-            url('../assets/img/masterclasses-mob-left-bg.png') left -136px top 60px / 400px auto no-repeat,
-            url('../assets/img/masterclasses-mob-right-bg.png') right -300px top 32px / 580px auto no-repeat;
+            url('../assets/img/partner-worldwide-mob-left.png') left bottom / 50vw auto no-repeat,
+            url('../assets/img/partner-worldwide-mob-right.png') right bottom / 50vw auto no-repeat;
     }
 
     .masterclasses__title {
