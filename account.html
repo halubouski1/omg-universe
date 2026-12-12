@@ -274,19 +274,35 @@
 
                 <section class="acc__panel" data-acc-panel="addresses" aria-label="Addresses" hidden>
                     <div class="acc__addresses">
-                        <div class="acc__card">
-                            <h2 class="acc__card-title">Billing &amp; shipping address</h2>
-                            <address>Maria Ivanova<br>Viru 5-12<br>10140 Tallinn<br>Estonia<br>+372 5555 0000</address>
+                        <div class="acc__card acc-addr" data-acc-addr="billing">
+                            <div class="acc-addr__head"><h2 class="acc__card-title">Billing address</h2><button class="acc-addr__edit" type="button" data-acc-addr-edit aria-expanded="false">Edit</button></div>
+                            <p class="acc-addr__hint">Goes on your invoices and receipts.</p>
+                            <address data-acc-addr-view>Maria Ivanova<br>Viru 5-12<br>10140 Tallinn<br>Estonia<br>+372 5555 0000</address>
+                            <div class="acc__success" data-acc-form-done hidden>Billing address saved.</div>
+                            <form class="acc__form acc-addr__form" novalidate data-acc-save data-acc-addr-form hidden>
+                                <div class="acc__row"><div class="acc__field"><label for="b-first_name">First name</label><input id="b-first_name" name="first_name" type="text" value="Maria" autocomplete="billing given-name" required></div><div class="acc__field"><label for="b-last_name">Last name</label><input id="b-last_name" name="last_name" type="text" value="Ivanova" autocomplete="billing family-name" required></div></div>
+                                <div class="acc__row"><div class="acc__field"><label for="b-company">Company <span class="acc-addr__opt">(optional)</span></label><input id="b-company" name="company" type="text" value="" autocomplete="billing organization"></div><div class="acc__field"><label for="b-vat">VAT number <span class="acc-addr__opt">(optional)</span></label><input id="b-vat" name="vat" type="text" value=""></div></div>
+                                <div class="acc__field"><label for="b-address_1">Street address</label><input id="b-address_1" name="address_1" type="text" value="Viru 5-12" autocomplete="billing address-line1" required></div>
+                                <div class="acc__field"><label for="b-address_2">Apartment, suite <span class="acc-addr__opt">(optional)</span></label><input id="b-address_2" name="address_2" type="text" value="" autocomplete="billing address-line2"></div>
+                                <div class="acc__row"><div class="acc__field"><label for="b-postcode">Postcode</label><input id="b-postcode" name="postcode" type="text" value="10140" autocomplete="billing postal-code" required></div><div class="acc__field"><label for="b-city">City</label><input id="b-city" name="city" type="text" value="Tallinn" autocomplete="billing address-level2" required></div></div>
+                                <div class="acc__row"><div class="acc__field"><label for="b-country">Country</label><input id="b-country" name="country" type="text" value="Estonia" autocomplete="billing country-name" required></div><div class="acc__field"><label for="b-phone">Phone</label><input id="b-phone" name="phone" type="tel" value="+372 5555 0000" autocomplete="billing tel" required></div></div>
+                                <div class="acc__actions"><button type="submit">Save billing address</button></div>
+                            </form>
                         </div>
-                        <div class="acc__card">
-                            <h2 class="acc__card-title">Edit address</h2>
-                            <div class="acc__success" data-acc-form-done hidden>Address saved.</div>
-                            <form class="acc__form" novalidate data-acc-save>
-                                <div class="acc__row"><div class="acc__field"><label for="f-first-name">First name</label><input id="f-first-name" name="first_name" type="text" value="Maria" required></div><div class="acc__field"><label for="f-last-name">Last name</label><input id="f-last-name" name="last_name" type="text" value="Ivanova" required></div></div>
-                                <div class="acc__field"><label for="f-address-1">Street address</label><input id="f-address-1" name="address_1" type="text" value="Viru 5-12" required></div>
-                                <div class="acc__row"><div class="acc__field"><label for="f-city">City</label><input id="f-city" name="city" type="text" value="Tallinn" required></div><div class="acc__field"><label for="f-postcode">Postcode</label><input id="f-postcode" name="postcode" type="text" value="10140" required></div></div>
-                                <div class="acc__row"><div class="acc__field"><label for="f-country">Country</label><input id="f-country" name="country" type="text" value="Estonia" required></div><div class="acc__field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" value="+372 5555 0000" required></div></div>
-                                <div class="acc__actions"><button type="submit">Save address</button></div>
+                        <div class="acc__card acc-addr" data-acc-addr="shipping">
+                            <div class="acc-addr__head"><h2 class="acc__card-title">Shipping address</h2><button class="acc-addr__edit" type="button" data-acc-addr-edit aria-expanded="false">Edit</button></div>
+                            <p class="acc-addr__hint">Where we send your parcels.</p>
+                            <label class="acc-check acc-addr__same"><input type="checkbox" data-acc-addr-same><span class="acc-check__box" aria-hidden="true"><img src="assets/icons/check.svg" alt="" width="9" height="6"></span><span>Same as billing address</span></label>
+                            <address data-acc-addr-view>Maria Ivanova<br>Mustamäe tee 16, Studio 3<br>10617 Tallinn<br>Estonia<br>+372 5555 0000</address>
+                            <div class="acc__success" data-acc-form-done hidden>Shipping address saved.</div>
+                            <form class="acc__form acc-addr__form" novalidate data-acc-save data-acc-addr-form hidden>
+                                <div class="acc__row"><div class="acc__field"><label for="s-first_name">First name</label><input id="s-first_name" name="first_name" type="text" value="Maria" autocomplete="shipping given-name" required></div><div class="acc__field"><label for="s-last_name">Last name</label><input id="s-last_name" name="last_name" type="text" value="Ivanova" autocomplete="shipping family-name" required></div></div>
+                                <div class="acc__row"><div class="acc__field"><label for="s-company">Company <span class="acc-addr__opt">(optional)</span></label><input id="s-company" name="company" type="text" value="" autocomplete="shipping organization"></div><div class="acc__field"><label for="s-phone">Phone</label><input id="s-phone" name="phone" type="tel" value="+372 5555 0000" autocomplete="shipping tel" required></div></div>
+                                <div class="acc__field"><label for="s-address_1">Street address</label><input id="s-address_1" name="address_1" type="text" value="Mustamäe tee 16" autocomplete="shipping address-line1" required></div>
+                                <div class="acc__field"><label for="s-address_2">Apartment, suite <span class="acc-addr__opt">(optional)</span></label><input id="s-address_2" name="address_2" type="text" value="Studio 3" autocomplete="shipping address-line2"></div>
+                                <div class="acc__row"><div class="acc__field"><label for="s-postcode">Postcode</label><input id="s-postcode" name="postcode" type="text" value="10617" autocomplete="shipping postal-code" required></div><div class="acc__field"><label for="s-city">City</label><input id="s-city" name="city" type="text" value="Tallinn" autocomplete="shipping address-level2" required></div></div>
+                                <div class="acc__row"><div class="acc__field"><label for="s-country">Country</label><input id="s-country" name="country" type="text" value="Estonia" autocomplete="shipping country-name" required></div><div class="acc__field"><label for="s-note">Delivery note <span class="acc-addr__opt">(optional)</span></label><input id="s-note" name="note" type="text" value=""></div></div>
+                                <div class="acc__actions"><button type="submit">Save shipping address</button></div>
                             </form>
                         </div>
                     </div>

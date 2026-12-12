@@ -1,0 +1,303 @@
+/* ==========================================================================
+   Partner management (admin.html) — layout from dash.css, a few extras
+   ========================================================================== */
+.adm .dash__link {
+    position: relative;
+}
+
+.adm-count {
+    margin-left: auto;
+    min-width: 22px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: #4a932f;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 18px;
+    text-align: center;
+    color: #fff;
+}
+
+.adm-count[hidden] {
+    display: none;
+}
+
+.adm__panel[hidden] {
+    display: none;
+}
+
+.adm__panel {
+    display: grid;
+    gap: 16px;
+}
+
+.adm-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.adm-kpi__label {
+    font-size: 13px;
+    color: #7b7d82;
+}
+
+.adm-kpi__value {
+    margin: 10px 0 6px;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.adm-kpi__note {
+    font-size: 13px;
+    color: #7b7d82;
+}
+
+.adm-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+}
+
+.adm-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.adm-bar .dash-card__title {
+    margin: 0;
+}
+
+.adm .partner-filters {
+    margin-bottom: 18px;
+}
+
+.adm .partner-field input,
+.adm .partner-field select[data-native] {
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid rgba(0, 0, 0, .12);
+    border-radius: 12px;
+    background: #fff;
+    font: inherit;
+    font-size: 14px;
+}
+
+.adm-table td {
+    vertical-align: top;
+}
+
+.adm-sub {
+    display: block;
+    margin-top: 3px;
+    font-size: 12px;
+    color: #8a8c90;
+}
+
+.adm code {
+    font-family: inherit;
+    font-weight: 600;
+    letter-spacing: .03em;
+}
+
+.adm-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+}
+
+.adm-actions button {
+    padding: 7px 12px;
+    border: 1px solid rgba(0, 0, 0, .12);
+    border-radius: 999px;
+    background: #fff;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color .2s ease;
+}
+
+.adm-actions button:hover {
+    background: #f1f3f6;
+}
+
+.adm-actions .is-primary {
+    border-color: #4a932f;
+    background: #4a932f;
+    color: #fff;
+}
+
+.adm-actions .is-primary:hover {
+    background: #3d7c26;
+}
+
+.adm-actions .is-danger {
+    color: #c0392b;
+}
+
+.adm-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #eef0f3;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.adm-badge--active,
+.adm-badge--available { background: #e7f4e1; color: #2f7a17; }
+.adm-badge--pending { background: #fff4d6; color: #8a6200; }
+.adm-badge--under-review { background: #fde7d9; color: #a2470f; }
+.adm-badge--suspended,
+.adm-badge--cancelled { background: #f6e1e1; color: #a12a2a; }
+.adm-badge--reduced { background: #e6ecf8; color: #34508a; }
+
+.adm-todo {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.adm-todo button {
+    width: 100%;
+    padding: 14px 16px;
+    border: 0;
+    border-radius: 12px;
+    background: #f4f6f8;
+    font: inherit;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.adm-todo button::after {
+    content: ' →';
+    color: #4a932f;
+}
+
+.adm-todo__done {
+    color: #4a932f;
+}
+
+.adm-note {
+    margin-bottom: 18px;
+    font-size: 14px;
+    color: #6d6f73;
+}
+
+.adm-apps {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.adm-app {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px;
+    border: 1px solid rgba(0, 0, 0, .08);
+    border-radius: 14px;
+}
+
+.adm-app p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.adm-empty {
+    padding: 24px 0 6px;
+    color: #8a8c90;
+}
+
+.adm-empty[hidden] {
+    display: none;
+}
+
+.adm-sum {
+    margin-top: 14px;
+    font-size: 13px;
+    color: #6d6f73;
+}
+
+.adm-rules {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding-left: 18px;
+    line-height: 1.5;
+}
+
+.adm-dialog {
+    width: min(560px, calc(100% - 32px));
+    padding: 28px;
+    border: 0;
+    border-radius: 20px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .25);
+}
+
+.adm-dialog::backdrop {
+    background: rgba(10, 12, 14, .45);
+}
+
+.adm-cancel {
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.adm-toast {
+    position: fixed;
+    z-index: 50;
+    bottom: 24px;
+    left: 50%;
+    max-width: calc(100% - 32px);
+    padding: 12px 18px;
+    border-radius: 12px;
+    background: #141414;
+    font-size: 14px;
+    color: #fff;
+    transform: translateX(-50%);
+}
+
+.adm-toast[hidden] {
+    display: none;
+}
+
+@media (max-width: 1025px) {
+    .adm-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .adm-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 570px) {
+    .adm-kpis { grid-template-columns: 1fr; }
+    .adm-app { flex-direction: column; }
+    .adm-actions { justify-content: flex-start; }
+}
+
+.adm .partner-field select[data-native] {
+    min-width: 200px;
+    border: 0;
+    background-color: #eef0f3;
+}
+
+.adm .dash-pill {
+    border: 1px solid rgba(0, 0, 0, .12);
+}

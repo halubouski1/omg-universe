@@ -4,7 +4,8 @@
 const BAG_EASE = 'cubic-bezier(.22, 1, .36, 1)';
 const DELIVERY_PRICE = 0;
 
-const formatUsd = (value) => `$${value.toLocaleString('en-US')} USD`;
+// data-price is in euro cents: 4200 → 42,00€
+const formatUsd = (value) => `${(value / 100).toFixed(2).replace('.', ',')}€`;
 
 const initBag = (bag) => {
   const list = bag.querySelector('[data-bag-list]');

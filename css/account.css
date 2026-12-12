@@ -1016,3 +1016,61 @@
     gap: 12px;
     flex-wrap: wrap;
 }
+
+/* --- Addresses: billing and shipping, each with its own form ------------- */
+.acc__addresses {
+    align-items: start;
+}
+
+.acc-addr__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.acc-addr__head .acc__card-title {
+    margin-bottom: 6px;
+}
+
+.acc-addr__edit {
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    color: #4a932f;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.acc-addr__edit[hidden] {
+    display: none;
+}
+
+.acc-addr__hint {
+    margin-bottom: 18px;
+    font-size: 13px;
+    color: #8a8c90;
+}
+
+.acc-addr__same {
+    margin-bottom: 18px;
+}
+
+.acc-addr__form {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(0, 0, 0, .08);
+}
+
+.acc-addr__form[hidden] {
+    display: none;
+}
+
+.acc-addr__opt {
+    font-weight: 400;
+    color: #8a8c90;
+}

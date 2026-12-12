@@ -2192,3 +2192,49 @@ body.is-popup-open {
     outline: 1px solid currentColor;
     outline-offset: 2px;
 }
+
+/* --- Back link (secondary pages) -------------------------------------------
+   main.js sends it back in history when the visitor came from this site,
+   otherwise it follows its href */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 1;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+    color: inherit;
+    transition: opacity .3s ease;
+}
+
+.back-link img {
+    transform: rotate(90deg);
+    transition: transform .4s cubic-bezier(.22, 1, .36, 1);
+}
+
+.back-link:hover {
+    opacity: .7;
+}
+
+.back-link:hover img {
+    transform: rotate(90deg) translateY(3px);
+}
+
+.back-link:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 4px;
+}
+
+.back-link--block {
+    display: flex;
+    width: max-content;
+    margin-bottom: 24px;
+}
+
+/* white arrow on the dark checkout and tracking cards */
+.checkout-panel .back-link img,
+.tracking-card .back-link img {
+    filter: invert(1);
+}

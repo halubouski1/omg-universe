@@ -1580,21 +1580,3 @@
         order: 2;
     }
 }
-
-/* Tips now sit right above the Permanent Makeup banner (the eyebrow line
-   moved above them): keep the usual gap between the two sections */
-section.tips {
-    padding-bottom: 240px;
-}
-
-@media (max-width: 1919px) {
-    section.tips {
-        padding-bottom: 200px;
-    }
-}
-
-@media (max-width: 570px) {
-    section.tips {
-        padding-bottom: 160px;
-    }
-}

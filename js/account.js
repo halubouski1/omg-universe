@@ -25,8 +25,8 @@
   const params = new URLSearchParams(location.search);
   const account = params.get('account');
   const partner = account === 'partner' || account === 'partner-program';
-  const accountPath = account === 'partner-program' ? 'partner-program.html'
-    : partner ? 'partner-account.html' : 'account.html';
+  // One partner cabinet: partner-program.html (partner-account.html redirects there)
+  const accountPath = partner ? 'partner-program.html' : 'account.html';
 
   if (root.hasAttribute('data-auth-page')) {
     const tab = params.get('tab');
@@ -65,7 +65,6 @@
 
   const loginURL = new URL('login.html', location.href);
   if (root.hasAttribute('data-partner-program')) loginURL.searchParams.set('account', 'partner-program');
-  else if (location.pathname.endsWith('/partner-account.html')) loginURL.searchParams.set('account', 'partner');
   const goToLogin = () => location.replace(loginURL);
 
   const showView = (name) => {
@@ -187,5 +186,86 @@
     const tab = location.hash.slice(1);
     if (tabs.some((button) => button.dataset.accTab === tab)) loginURL.searchParams.set('tab', tab);
     goToLogin();
+  }
+})();
+
+// Addresses: billing and shipping are separate cards (in the EU they often
+// differ). "Edit" opens the card's own form, saving rewrites the card;
+// "Same as billing" makes shipping mirror the billing card.
+(() => {
+  const cards = document.querySelectorAll('[data-acc-addr]');
+  if (!cards.length) return;
+  const KEY = 'omg-demo-addresses';
+  const saved = (() => { try { return JSON.parse(sessionStorage.getItem(KEY) || '{}'); } catch { return {}; } })();
+  const keep = () => { try { sessionStorage.setItem(KEY, JSON.stringify(saved)); } catch { /* private mode */ } };
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const lines = (form) => {
+    const v = (n) => (form.elements[n]?.value || '').trim();
+    return [
+      `${v('first_name')} ${v('last_name')}`.trim(),
+      v('company') + (v('vat') ? ` · VAT ${v('vat')}` : ''),
+      [v('address_1'), v('address_2')].filter(Boolean).join(', '),
+      `${v('postcode')} ${v('city')}`.trim(),
+      v('country'),
+      v('phone'),
+    ].filter(Boolean).map(esc).join('<br>');
+  };
+  const byType = (t) => document.querySelector(`[data-acc-addr="${t}"]`);
+  const billing = byType('billing');
+  const shipping = byType('shipping');
+  const same = shipping?.querySelector('[data-acc-addr-same]');
+
+  const syncSame = () => {
+    if (!shipping || !same) return;
+    const on = same.checked;
+    const view = shipping.querySelector('[data-acc-addr-view]');
+    const edit = shipping.querySelector('[data-acc-addr-edit]');
+    const form = shipping.querySelector('[data-acc-addr-form]');
+    if (on) {
+      view.innerHTML = billing.querySelector('[data-acc-addr-view]').innerHTML;
+      form.hidden = true;
+      edit.setAttribute('aria-expanded', 'false');
+    } else {
+      view.innerHTML = lines(form);
+    }
+    edit.hidden = on;
+    saved.same = on;
+    keep();
+  };
+
+  cards.forEach((card) => {
+    const type = card.dataset.accAddr;
+    const form = card.querySelector('[data-acc-addr-form]');
+    const view = card.querySelector('[data-acc-addr-view]');
+    const edit = card.querySelector('[data-acc-addr-edit]');
+    const done = card.querySelector('[data-acc-form-done]');
+    if (saved[type]) {
+      Object.entries(saved[type]).forEach(([n, val]) => { if (form.elements[n]) form.elements[n].value = val; });
+      view.innerHTML = lines(form);
+    }
+    edit.addEventListener('click', () => {
+      const open = form.hidden;
+      form.hidden = !open;
+      edit.setAttribute('aria-expanded', String(open));
+      edit.textContent = open ? 'Cancel' : 'Edit';
+      if (done) done.hidden = true;
+      if (open) form.elements[0]?.focus();
+    });
+    form.addEventListener('submit', () => {
+      if (!form.checkValidity()) return;
+      saved[type] = Object.fromEntries([...form.elements].filter((el) => el.name).map((el) => [el.name, el.value]));
+      keep();
+      view.innerHTML = lines(form);
+      form.hidden = true;
+      edit.setAttribute('aria-expanded', 'false');
+      edit.textContent = 'Edit';
+      if (type === 'billing' && same?.checked) syncSame();
+    });
+  });
+
+  if (same) {
+    same.checked = !!saved.same;
+    same.addEventListener('change', syncSame);
+    if (same.checked) syncSame();
   }
 })();

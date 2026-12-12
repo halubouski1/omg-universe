@@ -832,3 +832,16 @@ document.addEventListener('animationend', (event) => {
     event.target.classList.remove('is-popping');
   }
 });
+
+// Back links: go back in history when the previous page is on this site,
+// otherwise follow the link (direct visits, links from search)
+document.addEventListener('click', (event) => {
+  const link = event.target.closest?.('[data-back]');
+  if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
+  let sameSite = false;
+  try { sameSite = document.referrer && new URL(document.referrer).origin === location.origin; } catch { /* no referrer */ }
+  if (sameSite && history.length > 1) {
+    event.preventDefault();
+    history.back();
+  }
+});

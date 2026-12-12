@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/vendor/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/account.css">
+    <link rel="stylesheet" href="css/dash.css">
+    <link rel="stylesheet" href="css/partner-program.css">
+    <title>Partner management — OMG Universe</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="page-light account-page admin-page">
+
+<header class="header header--dark">
+    <a class="header__brand" href="index.html" aria-label="OMG Universe — home">
+        <img class="header__logo" src="assets/icons/logo.svg" alt="OMG" width="68" height="40">
+    </a>
+
+    <div class="header__tools">
+        <div class="header__tools-wrapper">
+            <a class="header__icon-btn" href="#" aria-label="Search">
+                <img src="assets/icons/search.svg" alt="" width="19" height="19">
+            </a>
+            <a class="header__icon-btn" href="account.html" aria-label="My account">
+                <img src="assets/icons/account.svg" alt="" width="19" height="19">
+            </a>
+            <a class="header__icon-btn" href="favorites.html" aria-label="Wishlist">
+                <img src="assets/icons/favorites.svg" alt="" width="19" height="19">
+            </a>
+            <a class="header__icon-btn" href="cart.html" aria-label="Shopping bag">
+                <img src="assets/icons/cart.svg" alt="" width="18" height="18">
+            </a>
+        </div>
+        <button class="header__menu-btn" type="button" aria-label="Open menu" aria-controls="site-menu" data-popup-open="site-menu">
+            <img src="assets/icons/burger.svg" alt="" width="17" height="9">
+        </button>
+    </div>
+</header>
+
+<main>
+    <section class="acc adm" aria-label="Partner management" data-adm>
+        <div class="acc__inner">
+            <div class="dash">
+                <aside class="dash__side">
+                    <nav class="acc__nav dash__nav" aria-label="Management">
+                        <p class="dash__group">OMG Universe</p>
+                        <button class="dash__link is-active" type="button" data-adm-tab="overview"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h6v6H3zM11 3h6v6h-6zM3 11h6v6H3zM11 11h6v6h-6z"/></svg><span>Overview</span><b class="adm-count" data-adm-count="overview" hidden></b></button>
+                        <button class="dash__link" type="button" data-adm-tab="partners"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM1 18a6 6 0 0 1 12 0M14 4a3 3 0 0 1 0 5M15 12a5 5 0 0 1 4 6"/></svg><span>Partners</span><b class="adm-count" data-adm-count="partners" hidden></b></button>
+                        <button class="dash__link" type="button" data-adm-tab="applications"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h7l3 3v11H5zM8 10h4M8 13h4"/></svg><span>Applications</span><b class="adm-count" data-adm-count="applications" hidden></b></button>
+                        <button class="dash__link" type="button" data-adm-tab="orders"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h12l-1 10H5L4 7zM7 7V5a3 3 0 0 1 6 0v2"/></svg><span>Referral orders</span><b class="adm-count" data-adm-count="orders" hidden></b></button>
+                        <button class="dash__link" type="button" data-adm-tab="credit"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h14v10H3zM3 9h14M6 13h3"/></svg><span>Credit ledger</span><b class="adm-count" data-adm-count="credit" hidden></b></button>
+                        <p class="dash__group">Program</p>
+                        <button class="dash__link" type="button" data-adm-tab="rules"><svg class="dash__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM10 7v4M10 13.5v.5"/></svg><span>Rules</span><b class="adm-count" data-adm-count="rules" hidden></b></button>
+                    </nav>
+                    <div class="dash__user">
+                        <span class="dash__avatar" aria-hidden="true">A</span>
+                        <span class="dash__who"><b>OMG admin</b><span>Shop manager</span></span>
+                    </div>
+                </aside>
+
+                <div class="dash__main">
+                    <div class="dash__head">
+                        <div>
+                            <p class="dash__label">Partner management</p>
+                            <h1 class="dash__hello">Partners &amp; referral orders</h1>
+                            <p class="dash__date">Demo data — changes are kept in this browser only.</p>
+                        </div>
+                        <div class="dash__actions">
+                            <button class="dash-pill" type="button" data-adm-reset>Reset demo</button>
+                            <button class="dash-pill dash-pill--dark" type="button" data-adm-open-add>Add partner</button>
+                        </div>
+                    </div>
+
+                    <section class="adm__panel" data-adm-panel="overview" aria-label="Overview">
+                        <div class="adm-kpis" data-adm-kpis></div>
+                        <div class="adm-grid">
+                            <article class="dash-card">
+                                <h2 class="dash-card__title">Top partners, last 90 days</h2>
+                                <div class="acc__table-wrap"><table><thead><tr><th>Partner</th><th>Code</th><th class="is-num">Orders</th><th class="is-num">Revenue</th><th class="is-num">Credit</th></tr></thead><tbody data-adm-top></tbody></table></div>
+                            </article>
+                            <article class="dash-card">
+                                <h2 class="dash-card__title">Needs attention</h2>
+                                <ul class="adm-todo" data-adm-todo></ul>
+                            </article>
+                        </div>
+                    </section>
+
+                    <section class="adm__panel" data-adm-panel="partners" aria-label="Partners" hidden>
+                        <article class="dash-card">
+                            <div class="adm-bar">
+                                <h2 class="dash-card__title">Partners</h2>
+                                <div class="partner-filters">
+                                    <label class="partner-field"><span>Search</span><input type="search" placeholder="Name, e-mail or code" data-adm-search></label>
+                                    <label class="partner-field"><span>Status</span><select data-adm-pstatus><option value="">All</option><option value="active">Active</option><option value="suspended">Suspended</option></select></label>
+                                </div>
+                            </div>
+                            <div class="acc__table-wrap"><table class="adm-table"><thead><tr><th>Partner</th><th>Code</th><th>Since</th><th class="is-num">Orders</th><th class="is-num">Credit balance</th><th>Status</th><th><span class="visually-hidden">Actions</span></th></tr></thead><tbody data-adm-partners></tbody></table></div>
+                            <p class="adm-empty" data-adm-partners-empty hidden>No partners match this view.</p>
+                        </article>
+                    </section>
+
+                    <section class="adm__panel" data-adm-panel="applications" aria-label="Applications" hidden>
+                        <article class="dash-card">
+                            <h2 class="dash-card__title">Applications waiting for review</h2>
+                            <p class="adm-note">Check the salon or Instagram before approving. Approval creates the partner with a personal code and link.</p>
+                            <ul class="adm-apps" data-adm-apps></ul>
+                            <p class="adm-empty" data-adm-apps-empty hidden>No applications waiting.</p>
+                        </article>
+                    </section>
+
+                    <section class="adm__panel" data-adm-panel="orders" aria-label="Referral orders" hidden>
+                        <article class="dash-card">
+                            <div class="adm-bar">
+                                <h2 class="dash-card__title">Orders placed with a partner code or link</h2>
+                                <button class="dash-pill" type="button" data-adm-export>Export CSV</button>
+                            </div>
+                            <div class="partner-filters">
+                                <label class="partner-field"><span>Partner</span><select data-adm-opartner data-native><option value="">All partners</option></select></label>
+                                <label class="partner-field"><span>Status</span><select data-adm-ostatus><option value="">All statuses</option><option>Pending</option><option>Available</option><option>Reduced</option><option>Cancelled</option><option>Under review</option></select></label>
+                                <label class="partner-field"><span>Period</span><select data-adm-operiod><option value="">All time</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last 12 months</option></select></label>
+                            </div>
+                            <div class="acc__table-wrap"><table class="adm-table"><thead><tr><th>Order</th><th>Date</th><th>Partner</th><th>Via</th><th class="is-num">Eligible</th><th class="is-num">Credit 5%</th><th>Status</th><th><span class="visually-hidden">Actions</span></th></tr></thead><tbody data-adm-orders></tbody></table></div>
+                            <p class="adm-empty" data-adm-orders-empty hidden>No orders match this view.</p>
+                            <p class="adm-sum" data-adm-orders-sum></p>
+                        </article>
+                    </section>
+
+                    <section class="adm__panel" data-adm-panel="credit" aria-label="Credit ledger" hidden>
+                        <div class="adm-grid">
+                            <article class="dash-card">
+                                <h2 class="dash-card__title">Manual adjustment</h2>
+                                <form class="acc__form" data-adm-adjust novalidate>
+                                    <label class="partner-field"><span>Partner</span><select name="partner" data-adm-apartner data-native required></select></label>
+                                    <div class="acc__field"><label for="adm-amount">Amount, € (minus to deduct)</label><input id="adm-amount" name="amount" type="number" step="0.01" required></div>
+                                    <div class="acc__field"><label for="adm-reason">Reason</label><input id="adm-reason" name="reason" type="text" placeholder="e.g. Goodwill for delayed parcel" required></div>
+                                    <div class="acc__actions"><button type="submit">Save adjustment</button></div>
+                                </form>
+                            </article>
+                            <article class="dash-card">
+                                <h2 class="dash-card__title">Ledger</h2>
+                                <div class="acc__table-wrap"><table><thead><tr><th>Date</th><th>Partner</th><th>Entry</th><th class="is-num">Amount</th></tr></thead><tbody data-adm-ledger></tbody></table></div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <section class="adm__panel" data-adm-panel="rules" aria-label="Rules" hidden>
+                        <article class="dash-card">
+                            <h2 class="dash-card__title">How the program is calculated</h2>
+                            <ul class="adm-rules">
+                                <li><b>10%</b> discount for the shopper on eligible orders with a partner code or link.</li>
+                                <li><b>5%</b> credit for the partner, counted on the amount after the discount, without VAT and shipping.</li>
+                                <li><b>14 days</b> after payment the credit moves from Pending to Available (return period). Returns reduce it, cancellations remove it.</li>
+                                <li><b>12 months</b> — available credit expires a year after it was earned.</li>
+                                <li><b>Excluded:</b> promotions and markdowns, B2B orders, the partner’s own orders, shipping.</li>
+                                <li><b>Under review:</b> orders where the shopper shares the partner’s e-mail, phone, address or card are held until you approve or reject them.</li>
+                            </ul>
+                        </article>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <dialog class="adm-dialog" data-adm-add aria-labelledby="adm-add-title">
+        <form class="acc__form" method="dialog" data-adm-add-form novalidate>
+            <h2 class="dash-card__title" id="adm-add-title">Add partner</h2>
+            <div class="acc__row"><div class="acc__field"><label for="adm-name">Name</label><input id="adm-name" name="name" type="text" required></div><div class="acc__field"><label for="adm-email">E-mail</label><input id="adm-email" name="email" type="email" required></div></div>
+            <div class="acc__row"><div class="acc__field"><label for="adm-country">Country</label><input id="adm-country" name="country" type="text" value="Estonia" required></div><div class="acc__field"><label for="adm-code">Code (leave empty to generate)</label><input id="adm-code" name="code" type="text" maxlength="16"></div></div>
+            <div class="acc__actions"><button type="submit" value="save">Add partner</button><button class="adm-cancel" type="button" data-adm-close>Cancel</button></div>
+        </form>
+    </dialog>
+    <p class="adm-toast" data-adm-toast role="status" hidden></p>
+</main>
+<footer class="footer">
+    <div class="footer__card">
+        <div class="footer__nav">
+            <nav class="footer__group" aria-labelledby="footer-pages">
+                <p class="footer__label" id="footer-pages">Pages</p>
+                <ul class="footer__links">
+                        <li data-aos="fade-up" data-aos-delay="0"><a class="footer__link" href="catalog.html">Products</a></li>
+                        <li data-aos="fade-up" data-aos-delay="70"><a class="footer__link" href="course.html">Classes</a></li>
+                        <li data-aos="fade-up" data-aos-delay="140"><a class="footer__link" href="pigments.html">Pigments</a></li>
+                        <li data-aos="fade-up" data-aos-delay="140"><a class="footer__link" href="pencils.html">Pencils</a></li>
+                        <li data-aos="fade-up" data-aos-delay="210"><a class="footer__link" href="needles.html">Needles</a></li>
+                        <li data-aos="fade-up" data-aos-delay="280"><a class="footer__link" href="partners.html">Partners</a></li>
+                </ul>
+            </nav>
+            <nav class="footer__group footer__group--end" aria-labelledby="footer-follow">
+                <p class="footer__label" id="footer-follow">Follow us</p>
+                <ul class="footer__links">
+                        <li data-aos="fade-up" data-aos-delay="0"><a class="footer__link" href="#">Instagram</a></li>
+                        <li data-aos="fade-up" data-aos-delay="70"><a class="footer__link" href="#">YouTube</a></li>
+                        <li data-aos="fade-up" data-aos-delay="140"><a class="footer__link" href="#">WhatsApp</a></li>
+                        <li data-aos="fade-up" data-aos-delay="210"><a class="footer__link" href="#">Telegram</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <hr class="footer__divider">
+
+        <div class="footer__contacts" id="contacts" data-aos="fade-up">
+            <div class="footer__contact">
+                <p class="footer__contact-label">Phone Number <img class="footer__star" src="assets/icons/footer-label-star.svg" alt="" width="19" height="19"></p>
+                <a class="footer__contact-value" href="tel:+3732311113131">+373 (231)-111-31-31</a>
+            </div>
+            <div class="footer__contact footer__contact--end">
+                <p class="footer__contact-label">office <img class="footer__star" src="assets/icons/footer-label-star.svg" alt="" width="19" height="19"></p>
+                <address class="footer__contact-value footer__address">Viige 11, 13516 Tallinn, Estonia Reg</address>
+            </div>
+        </div>
+
+        <button class="footer__to-top" data-aos="zoom-in" data-aos-delay="100" type="button" aria-label="Back to top" data-scroll-top>
+            <img src="assets/icons/footer-arrow-top.svg" alt="" width="14" height="14">
+        </button>
+    </div>
+
+    <div class="footer__bottom">
+        <p class="footer__copy">© 2026</p>
+        <a class="footer__dev" href="#" aria-label="Website development">
+            <img src="assets/icons/dev-logo.svg" alt="" width="160" height="35">
+        </a>
+        <a class="footer__legal" href="privacy.html">Privacy terms</a>
+    </div>
+</footer>
+
+<div class="menu" id="site-menu" role="dialog" aria-modal="true" aria-label="Menu" data-popup data-lenis-prevent>
+    <div class="menu__overlay" data-popup-close></div>
+    <div class="menu__panel">
+        <div class="menu__shape" aria-hidden="true"></div>
+        <button class="menu__close" type="button" aria-label="Close menu" data-popup-close>
+            <img src="assets/icons/close.svg" alt="" width="23" height="23">
+        </button>
+        <a class="menu__logo" href="index.html" aria-label="OMG Universe — home">
+            <img src="assets/icons/logo.svg" alt="" width="136" height="80">
+        </a>
+        <nav class="menu__nav" aria-label="Main">
+            <ul class="menu__links">
+                <li style="--i: 0"><a class="menu__link" href="index.html" data-text="Home"><span class="menu__link-text">Home</span></a></li>
+                <li style="--i: 1"><a class="menu__link" href="course.html" data-text="Online course"><span class="menu__link-text">Online course</span></a></li>
+                <li style="--i: 2"><a class="menu__link" href="catalog.html" data-text="Catalog"><span class="menu__link-text">Catalog</span></a></li>
+                <li style="--i: 3"><a class="menu__link" href="tracking.html" data-text="Track order"><span class="menu__link-text">Track order</span></a></li>
+                <li style="--i: 4"><a class="menu__link" href="partners.html" data-text="Partners"><span class="menu__link-text">Partners</span></a></li>
+                <li style="--i: 5"><a class="menu__link" href="#contacts" data-text="Contact us"><span class="menu__link-text">Contact us</span></a></li>
+            </ul>
+        </nav>
+        <div class="menu__contacts">
+            <div class="footer__contact">
+                <p class="footer__contact-label">Phone Number <img class="footer__star" src="assets/icons/footer-label-star.svg" alt="" width="19" height="19"></p>
+                <a class="footer__contact-value" href="tel:+3732311113131">+373 (231)-111-31-31</a>
+            </div>
+            <div class="footer__contact footer__contact--end">
+                <p class="footer__contact-label">office <img class="footer__star" src="assets/icons/footer-label-star.svg" alt="" width="19" height="19"></p>
+                <address class="footer__contact-value footer__address">Viige 11, 13516 Tallinn, Estonia Reg</address>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/vendor/aos.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/select.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

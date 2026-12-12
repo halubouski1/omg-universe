@@ -341,3 +341,122 @@
         font-size: 14px;
     }
 }
+/* ==========================================================================
+   Cart v2 — products listed on the left, order summary on the right
+   (the same arrangement as the checkout page)
+   ========================================================================== */
+.cart .cart__panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(340px, 440px);
+    column-gap: clamp(32px, 4vw, 72px);
+    align-items: start;
+}
+
+.cart .cart__items {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin-top: 48px;
+    border-top: 1px solid rgba(0, 0, 0, .12);
+}
+
+.cart .bag-item {
+    gap: 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, .12);
+}
+
+.cart .bag-item__image {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+}
+
+.cart .summary {
+    position: sticky;
+    top: 110px;
+    flex-direction: column;
+    gap: 32px;
+    min-height: 0;
+    margin: 0;
+    padding: 36px 32px;
+    border-radius: 20px;
+    -webkit-mask: none;
+    mask: none;
+}
+
+.cart .summary__details {
+    padding: 0 0 28px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .25);
+}
+
+.cart .summary__actions {
+    flex-direction: column;
+    margin-top: 28px;
+}
+
+.cart .summary__promo,
+.cart .summary__checkout-btn {
+    flex: none;
+    width: 100%;
+    height: 56px;
+}
+
+@media (max-width: 1025px) {
+    .cart .cart__panel {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 40px;
+    }
+
+    .cart .summary {
+        position: static;
+    }
+}
+
+@media (max-width: 570px) {
+    .cart .bag-item {
+        gap: 14px;
+        padding: 18px 0;
+    }
+
+    .cart .bag-item__image {
+        width: 84px;
+        height: 84px;
+    }
+
+    .cart .summary {
+        padding: 26px 20px;
+    }
+}
+
+/* Cart v2: price list fits the card, totals sit right under it,
+   the back link stays on every width */
+.cart .summary__details {
+    padding-right: 0;
+}
+
+.cart .summary__list {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    gap: 18px 20px;
+    font-size: 14px;
+}
+
+.cart .summary__note {
+    font-size: 12px;
+}
+
+.cart .summary__checkout {
+    margin-top: 0;
+}
+
+.cart .summary__total {
+    font-size: 14px;
+}
+
+.cart .cart__back {
+    display: inline-flex;
+}
+
+.cart .summary__list dd {
+    justify-self: end;
+}

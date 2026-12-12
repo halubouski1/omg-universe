@@ -15,7 +15,7 @@
 </head>
 <body>
 
-<header class="header">
+<header class="header header--dark">
     <a class="header__brand" href="index.html" aria-label="OMG Universe — home">
         <img class="header__logo" src="assets/icons/logo.svg" alt="OMG" width="68" height="40">
     </a>
@@ -42,39 +42,19 @@
 </header>
 
 <main>
-    <section class="hero product-hero" aria-labelledby="product-title">
-        <div class="hero__media">
-            <picture>
-                <source media="(max-width: 570px)" srcset="assets/img/pigments-hero-mob.jpg" width="360" height="706">
-                <img class="hero__slide is-active" src="assets/img/pigments-hero.jpg" alt="" width="1920" height="1217" fetchpriority="high">
-            </picture>
-        </div>
 
-        <div class="product-hero__inner">
-            <nav class="breadcrumbs" aria-label="Breadcrumb" data-aos="fade">
+    <section class="product-details" aria-labelledby="product-details-title">
+        <div class="product-top">
+            <a class="back-link" href="catalog.html" data-back><img src="assets/icons/options-chevron.svg" alt="" width="9" height="6">Back</a>
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
                 <ol class="breadcrumbs__list">
                     <li><a class="breadcrumbs__link" href="index.html">Home</a></li>
                     <li><a class="breadcrumbs__link" href="catalog.html">Catalog</a></li>
                     <li><span class="breadcrumbs__current" aria-current="page">6 Galaxy</span></li>
                 </ol>
             </nav>
-
-            <div class="product-hero__bottom">
-                <h1 class="product-hero__title" id="product-title">
-                    <span class="product-hero__kicker" data-aos="fade-up">Eyebrow pigments</span>
-                    <span class="product-hero__name" data-aos="fade-up" data-aos-delay="120">6 Galaxy</span>
-                </h1>
-
-                <div class="product-hero__buy" data-aos="fade-up" data-aos-delay="240">
-                    <span class="product-hero__price-label">Price</span>
-                    <p class="product-hero__price">42€</p>
-                    <a class="btn btn--light" href="cart.html">Buy now</a>
-                </div>
-            </div>
         </div>
-    </section>
 
-    <section class="product-details" aria-labelledby="product-details-title">
         <p class="product-details__code" data-aos="fade">Product code: 6</p>
 
         <div class="product-details__body">
@@ -86,7 +66,8 @@
 
             <div class="product-info">
                 <div class="product-info__head" data-aos="fade-up" data-aos-delay="100">
-                    <h2 class="product-info__title" id="product-details-title">6 Galaxy</h2>
+                    <p class="product-info__kicker">Eyebrow pigments</p>
+                    <h1 class="product-info__title" id="product-details-title">6 Galaxy</h1>
                     <p class="product-info__price"><del>60€</del> 42€</p>
                 </div>
 
@@ -145,74 +126,334 @@ CI: 77499, 77491, 77492, 19140:1</p>
         </div>
     </section>
 
-    <section class="related" aria-labelledby="related-title">
-        <h2 class="visually-hidden" id="related-title">You may also like</h2>
-        <ul class="catalog__grid">
-            <li class="product" data-aos="fade-up" data-aos-delay="0">
-                <article class="product__card">
-                    <div class="product__media">
-                        <img class="product__image" src="assets/img/cover-up-pigments-1.jpg" alt="" width="461" height="622" loading="lazy">
-                        <button class="product__add" type="button" aria-label="Add 11 Sun Flash to cart"></button>
-                        <button class="product__fav" type="button" aria-label="Add 11 Sun Flash to favorites" aria-pressed="false"></button>
-                    </div>
-                    <div class="product__info">
-                        <div class="product__meta">
-                            <span class="product__size">Cover-up pigments</span>
-                            <h2 class="product__name"><a class="product__link" href="product-11-sun-flash.html">11 Sun Flash</a></h2>
-                        </div>
-                        <p class="product__price"><del>60€</del> 42€</p>
-                    </div>
-                </article>
-            </li>
-            <li class="product" data-aos="fade-up" data-aos-delay="80">
-                <article class="product__card">
-                    <div class="product__media">
-                        <img class="product__image" src="assets/img/cover-up-pigments-2.jpg" alt="" width="461" height="622" loading="lazy">
-                        <button class="product__add" type="button" aria-label="Add 12 Saturn to cart"></button>
-                        <button class="product__fav" type="button" aria-label="Add 12 Saturn to favorites" aria-pressed="false"></button>
-                    </div>
-                    <div class="product__info">
-                        <div class="product__meta">
-                            <span class="product__size">Cover-up pigments</span>
-                            <h2 class="product__name"><a class="product__link" href="product-12-saturn.html">12 Saturn</a></h2>
-                        </div>
-                        <p class="product__price"><del>60€</del> 42€</p>
-                    </div>
-                </article>
-            </li>
-            <li class="product" data-aos="fade-up" data-aos-delay="160">
-                <article class="product__card">
-                    <div class="product__media">
-                        <img class="product__image" src="assets/img/cover-up-pigments-3.jpg" alt="" width="461" height="622" loading="lazy">
-                        <button class="product__add" type="button" aria-label="Add 13 UFO to cart"></button>
-                        <button class="product__fav" type="button" aria-label="Add 13 UFO to favorites" aria-pressed="false"></button>
-                    </div>
-                    <div class="product__info">
-                        <div class="product__meta">
-                            <span class="product__size">Cover-up pigments</span>
-                            <h2 class="product__name"><a class="product__link" href="product-13-ufo.html">13 UFO</a></h2>
-                        </div>
-                        <p class="product__price"><del>60€</del> 42€</p>
-                    </div>
-                </article>
-            </li>
-            <li class="product" data-aos="fade-up" data-aos-delay="240">
-                <article class="product__card">
-                    <div class="product__media">
-                        <img class="product__image" src="assets/img/eyebrow-pigments-1.jpg" alt="" width="461" height="622" loading="lazy">
-                        <button class="product__add" type="button" aria-label="Add 2 Moon to cart"></button>
-                        <button class="product__fav" type="button" aria-label="Add 2 Moon to favorites" aria-pressed="false"></button>
-                    </div>
-                    <div class="product__info">
-                        <div class="product__meta">
-                            <span class="product__size">Eyebrow pigments</span>
-                            <h2 class="product__name"><a class="product__link" href="product-2-moon.html">2 Moon</a></h2>
-                        </div>
-                        <p class="product__price"><del>60€</del> 42€</p>
-                    </div>
-                </article>
-            </li>
-        </ul>
+    <section class="related related--loop" aria-labelledby="related-title">
+        <h2 class="related__title" id="related-title">You may also like</h2>
+        <div class="related__viewport">
+            <div class="related__track">
+                <ul class="related__group">
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/cover-up-pigments-1.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 11 Sun Flash to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 11 Sun Flash to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Cover-up pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-11-sun-flash.html">11 Sun Flash</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/cover-up-pigments-2.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 12 Saturn to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 12 Saturn to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Cover-up pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-12-saturn.html">12 Saturn</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/cover-up-pigments-3.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 13 UFO to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 13 UFO to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Cover-up pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-13-ufo.html">13 UFO</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/eyebrow-pigments-1.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 2 Moon to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 2 Moon to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Eyebrow pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-2-moon.html">2 Moon</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/eyebrow-pigments-2.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 3 Milky Way to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 3 Milky Way to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Eyebrow pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-3-milky-way.html">3 Milky Way</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/eyebrow-pigments-3.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 4 Infinity to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 4 Infinity to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Eyebrow pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-4-infinity.html">4 Infinity</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/product-img-1.jpg" alt="PMU Sketch Pencils box with three pencils" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add PMU Sketch Pencils to cart"></button>
+<button class="product__fav" type="button" aria-label="Add PMU Sketch Pencils to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">PMU Sketch</span>
+<h3 class="product__name"><a class="product__link" href="pencils.html">PMU Sketch Pencils</a></h3>
+</div>
+<p class="product__price"><del>24€</del> 16,80€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/product-latex-1.jpg" alt="Three OMG practice latex sheets with brow outlines" width="461" height="622" loading="lazy">
+<button class="product__fav" type="button" aria-label="Add OMG Latex to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Out of stock</span>
+<h3 class="product__name"><a class="product__link" href="latex.html">OMG Latex</a></h3>
+</div>
+<p class="product__price">from 6€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/eyebrow-pigments-4.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 5 Mercury to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 5 Mercury to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Eyebrow pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-5-mercury.html">5 Mercury</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/lips-pigments-1.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 204 Parhelion to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 204 Parhelion to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Pigments for lips</span>
+<h3 class="product__name"><a class="product__link" href="product-204-parhelion.html">204 Parhelion</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+</ul>
+                <ul class="related__group" aria-hidden="true" inert>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/cover-up-pigments-1.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 11 Sun Flash to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 11 Sun Flash to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Cover-up pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-11-sun-flash.html">11 Sun Flash</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/cover-up-pigments-2.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 12 Saturn to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 12 Saturn to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Cover-up pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-12-saturn.html">12 Saturn</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/cover-up-pigments-3.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 13 UFO to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 13 UFO to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Cover-up pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-13-ufo.html">13 UFO</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/eyebrow-pigments-1.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 2 Moon to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 2 Moon to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Eyebrow pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-2-moon.html">2 Moon</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/eyebrow-pigments-2.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 3 Milky Way to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 3 Milky Way to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Eyebrow pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-3-milky-way.html">3 Milky Way</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/eyebrow-pigments-3.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 4 Infinity to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 4 Infinity to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Eyebrow pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-4-infinity.html">4 Infinity</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/product-img-1.jpg" alt="PMU Sketch Pencils box with three pencils" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add PMU Sketch Pencils to cart"></button>
+<button class="product__fav" type="button" aria-label="Add PMU Sketch Pencils to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">PMU Sketch</span>
+<h3 class="product__name"><a class="product__link" href="pencils.html">PMU Sketch Pencils</a></h3>
+</div>
+<p class="product__price"><del>24€</del> 16,80€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/product-latex-1.jpg" alt="Three OMG practice latex sheets with brow outlines" width="461" height="622" loading="lazy">
+<button class="product__fav" type="button" aria-label="Add OMG Latex to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Out of stock</span>
+<h3 class="product__name"><a class="product__link" href="latex.html">OMG Latex</a></h3>
+</div>
+<p class="product__price">from 6€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/eyebrow-pigments-4.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 5 Mercury to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 5 Mercury to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Eyebrow pigments</span>
+<h3 class="product__name"><a class="product__link" href="product-5-mercury.html">5 Mercury</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+<li class="product">
+<article class="product__card">
+<div class="product__media">
+<img class="product__image" src="assets/img/lips-pigments-1.jpg" alt="" width="461" height="622" loading="lazy">
+<button class="product__add" type="button" aria-label="Add 204 Parhelion to cart"></button>
+<button class="product__fav" type="button" aria-label="Add 204 Parhelion to favorites" aria-pressed="false"></button>
+</div>
+<div class="product__info">
+<div class="product__meta">
+<span class="product__size">Pigments for lips</span>
+<h3 class="product__name"><a class="product__link" href="product-204-parhelion.html">204 Parhelion</a></h3>
+</div>
+<p class="product__price"><del>60€</del> 42€</p>
+</div>
+</article>
+</li>
+</ul>
+            </div>
+        </div>
     </section>
 
     <section class="cta" aria-labelledby="cta-title">

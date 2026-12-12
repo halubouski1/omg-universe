@@ -482,3 +482,149 @@
     background-color: #eceff4;
     color: var(--catalog-ink);
 }
+
+/* ==========================================================================
+   No hero any more: back link + breadcrumbs open the details block, the
+   category sits above the h1, related products run as a slow loop
+   ========================================================================== */
+.product-details {
+    padding-top: 150px;
+}
+
+.product-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 32px;
+    margin-bottom: 40px;
+}
+
+.product-top .breadcrumbs__list {
+    font-size: 13px;
+    color: #7b7b7b;
+}
+
+.product-top .breadcrumbs__current {
+    color: #000;
+}
+
+.product-info__kicker {
+    margin-bottom: 12px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+    color: #4a932f;
+}
+
+.related--loop {
+    padding: 0 0 110px;
+    overflow: hidden;
+}
+
+.related__title {
+    margin: 0 var(--page-gutter) 36px;
+    font-weight: 300;
+    font-size: 40px;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+}
+
+.related__viewport {
+    overflow: hidden;
+}
+
+.related__track {
+    display: flex;
+    width: max-content;
+    animation: related-loop 60s linear infinite;
+}
+
+.related__viewport:hover .related__track,
+.related__viewport:focus-within .related__track {
+    animation-play-state: paused;
+}
+
+.related__group {
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0 15px 0 0;
+    list-style: none;
+}
+
+.related__group .product {
+    flex: none;
+    width: 300px;
+}
+
+@keyframes related-loop {
+    to { transform: translateX(-50%); }
+}
+
+@media (max-width: 769px) {
+    .product-details {
+        padding-top: 120px;
+    }
+
+    .product-top {
+        margin-bottom: 28px;
+    }
+
+    .related__title {
+        margin-bottom: 24px;
+        font-size: 28px;
+    }
+
+    .related__group .product {
+        width: 220px;
+    }
+
+    .related__track {
+        animation-duration: 45s;
+    }
+}
+
+/* No motion: a plain row that scrolls by hand, without the copy */
+@media (prefers-reduced-motion: reduce) {
+    .related__viewport {
+        overflow-x: auto;
+    }
+
+    .related__track {
+        animation: none;
+    }
+
+    .related__group[aria-hidden="true"] {
+        display: none;
+    }
+}
+
+/* media-product.css sets .product-details padding at every width — this
+   one wins so the back link clears the fixed header */
+section.product-details {
+    padding-top: 150px;
+}
+
+.product-info__head {
+    flex-wrap: wrap;
+}
+
+.product-info__kicker {
+    flex: 0 0 100%;
+}
+
+@media (max-width: 769px) {
+    section.product-details {
+        padding-top: 120px;
+    }
+}
+
+/* the old hero hid breadcrumbs on tablets/phones; next to Back they fit */
+@media (max-width: 1025px) {
+    .product-top .breadcrumbs__list {
+        display: flex;
+        font-size: 12px;
+    }
+}

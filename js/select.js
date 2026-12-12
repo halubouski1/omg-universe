@@ -101,5 +101,5 @@
   };
 
   // WooCommerce's country/state fields use their own search box (selectWoo)
-  document.querySelectorAll('.acc select:not(.country_select):not(.state_select)').forEach(enhance);
+  document.querySelectorAll('.acc select:not(.country_select):not(.state_select):not([data-native])').forEach(enhance);
 })();
