@@ -612,3 +612,34 @@
         padding-bottom: 100px;
     }
 }
+/* ==========================================================================
+   Portrait product photos (461×622 and 922×1244 — bottles, boxes) were cut
+   top and bottom by the 872:937 frame. The frame takes the photo's own
+   proportion instead: same height on desktop, narrower; nothing is cropped.
+   Pencils and latex (square-ish photos with thumbnails) keep the old frame.
+   ========================================================================== */
+.gallery__main--portrait {
+    width: auto;
+    aspect-ratio: 461 / 622;
+}
+
+.gallery__main--portrait .gallery__image {
+    object-fit: contain;
+}
+
+@media (max-width: 1370px) {
+    /* the photo column is as wide as the info column; the frame keeps
+       the photo's ratio, capped to one screen so it never grows huge */
+    .gallery__main--portrait {
+        flex: 0 1 auto;
+        width: min(100%, calc(var(--fixed-vh, 100vh) * .8 * 461 / 622));
+        height: auto;
+        aspect-ratio: 461 / 622;
+    }
+}
+
+@media (max-width: 1025px) {
+    .gallery__main--portrait {
+        width: 100%;
+    }
+}

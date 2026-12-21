@@ -1919,3 +1919,35 @@
         width: min(132%, 500px);
     }
 }
+
+/* ==========================================================================
+   Hero «Back to catalog» — the outlined button, arrow first and pointing back
+   ========================================================================== */
+.pigments-hero__btn.pigments-hero__btn--back {
+    justify-content: flex-start;
+    gap: 16px;
+}
+
+.pigments-hero__btn--back .pigments-hero__arrow--back {
+    transform: rotate(180deg);
+}
+
+.pigments-hero__btn--back:hover .pigments-hero__arrow--back {
+    transform: rotate(180deg) translateX(4px);
+}
+
+@media (max-width: 1919px) {
+    .pigments-hero__btn.pigments-hero__btn--back {
+        gap: 12px;
+    }
+
+    .pigments-hero__btn--back:hover .pigments-hero__arrow--back {
+        transform: rotate(180deg) translateX(3px);
+    }
+}
+
+@media (max-width: 570px) {
+    .pigments-hero__btn.pigments-hero__btn--back {
+        justify-content: center;
+    }
+}
