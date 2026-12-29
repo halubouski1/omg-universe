@@ -785,3 +785,20 @@
         filter: none;
     }
 }
+
+/* Phones: the totals sit under a rule right after the price list (the 104px
+   gap was room for a delivery row, which courses don't have); a focused
+   field stays white with dark text on the green card */
+@media (max-width: 769px) {
+    .checkout-summary__list--totals {
+        margin-top: 28px;
+        padding-top: 24px;
+        border-top: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .checkout-input:focus {
+        border-color: #44d62d;
+        background-color: #fff;
+        color: #141414;
+    }
+}

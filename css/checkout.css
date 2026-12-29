@@ -642,3 +642,24 @@
 .page-checkout .checkout__backdrop {
     bottom: calc((var(--checkout-frame) + var(--checkout-footer-space)) * -1);
 }
+
+/* Stripe styles its card form from the page: it takes the first
+   non-transparent background up from #payment (otherwise the light body)
+   and our white labels, which gave white labels on a light box. A barely
+   visible dark #payment makes it pick its dark theme: white labels on the
+   green card, white fields like ours. */
+#payment {
+    background-color: rgba(20, 20, 20, .01);
+}
+
+/* Payment method row (theme/woocommerce/checkout/payment-method.php): the
+   radio is a sibling of the label, the label covers the whole row */
+.payment-option__label {
+    cursor: pointer;
+}
+
+.payment-option__label::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+}

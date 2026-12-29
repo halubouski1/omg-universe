@@ -534,7 +534,7 @@
     }
 
     .menu__links {
-        gap: 39px;
+        gap: min(39px, calc((100vh - 300px) * .073));
     }
 
     .menu__links li {
@@ -542,7 +542,7 @@
     }
 
     .menu__link {
-        font-size: 56.25px;
+        font-size: min(56.25px, calc((100vh - 300px) / 9.49));
     }
     .fav-stack {
         top: 207px;
@@ -617,8 +617,12 @@
 }
 
 @media (max-width: 1370px) {
+    .menu__links {
+        gap: min(39px, calc((100vh - 300px) * .0823));
+    }
+
     .menu__link {
-        font-size: 45px;
+        font-size: min(45px, calc((100vh - 300px) * .0949));
     }
 }
 
@@ -767,11 +771,11 @@
     }
 
     .menu__links {
-        gap: 30px;
+        gap: min(30px, calc((100vh - 300px) * .0765));
     }
 
     .menu__link {
-        font-size: 40px;
+        font-size: min(40px, calc((100vh - 300px) * .102));
     }
 }
 /* ==========================================================================

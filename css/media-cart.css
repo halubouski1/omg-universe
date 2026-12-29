@@ -460,3 +460,11 @@
 .cart .summary__list dd {
     justify-self: end;
 }
+
+/* Phones: the card is a plain block here, so the 32px flex gap between the
+   price list and the total is gone — put the same air back under the rule */
+@media (max-width: 769px) {
+    .cart .summary__checkout {
+        margin-top: 24px;
+    }
+}
