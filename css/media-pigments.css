@@ -1998,10 +1998,10 @@
     }
 }
 
-/* Pigments hero v2 (three brow bottles over a podium, right of centre): on
+/* Pigments hero v3 (three brow bottles over a podium, in the right third): on
    tablets the cover crop keeps the bottles in view instead of the centre */
 @media (min-width: 571px) and (max-width: 1025px) {
     .pigments-hero__bg {
-        object-position: 62% 50%;
+        object-position: 80% 50%;
     }
 }
