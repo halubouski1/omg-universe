@@ -906,6 +906,20 @@
         object-position: 50% 0;
     }
 
+    /* Dark fade at the bottom so "CSHMR BROWS" and the lead read over the
+       bright chrome of the photo */
+    .hero__media::before {
+        content: '';
+        position: absolute;
+        z-index: 3;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 60%;
+        background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, .5) 40%, rgba(0, 0, 0, .85) 100%);
+        pointer-events: none;
+    }
+
     /* Glass strip moved down to the bottom-right corner, clear of the face */
     .hero__media::after {
         top: 22%;
@@ -1059,8 +1073,10 @@
        the card height */
     /* Home deck: upright mobile shot (<picture> source), filling the space
        between the title (~170px) and the button (~110px from the bottom) */
+    /* Centred on the free space between the title (one or two lines, ends at
+       ~102–129px) and the button (starts ~103px from the bottom) */
     .deck-card:not(.deck-card--pigments):not(.deck-card--light) .deck-card__image {
-        top: calc((var(--deck-card-h) + 60px) / 2);
+        top: calc(var(--deck-card-h) / 2 + 6px);
         width: auto;
         height: calc(var(--deck-card-h) - 260px);
         max-width: none;
@@ -1451,5 +1467,18 @@
 
     .fav-toast--removed {
         padding: 20px 22px;
+    }
+}
+
+/* Partner block, 1026–1439: "cover" on the fixed 825px band cut the figures
+   off at the sides; the picture now scales with the width and stands on the
+   bottom edge, so both women stay whole */
+@media (min-width: 1026px) and (max-width: 1439px) {
+    .masterclasses::before {
+        top: auto;
+        bottom: 0;
+        height: calc(100vw * 1100 / 1920);
+        background-position: center bottom;
+        background-size: 100% auto;
     }
 }

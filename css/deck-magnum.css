@@ -175,7 +175,7 @@
 /* Tall mobile card: the cartridge stands upright, sized from the card height */
 @media (max-width: 570px) {
     .deck .deck-card--magnum .deck-card__image {
-        --bottle-h: max(120px, calc(var(--deck-card-h) - 340px));
+        --bottle-h: max(120px, calc(var(--deck-card-h) - 300px));
         top: calc(180px + (var(--deck-card-h) - 250px - 95px) / 2);
         width: var(--bottle-h);
         max-width: none;
