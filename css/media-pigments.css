@@ -1812,33 +1812,79 @@
 }
 
 /* ==========================================================================
-   Bundles figures v2 (tube with a lime drop, muse with a chrome UFO): both
-   pictures are already cut at the page edge, so they sit flush on it and
-   scale with the viewport
+   Bundles figures v3 (the muse with a lime tear on the left, the Universe
+   bottle in a green splash on the right): both are cut at the page edge and
+   fade out at the top and bottom in the files themselves, so they run the
+   full height of the section, flush on the page edges, and the section's
+   height follows the viewport like the picture they came from
    ========================================================================== */
 @media (min-width: 770px) {
+    .bundles {
+        min-height: calc(900 / 1920 * 100vw);
+    }
+
+    .bundles__figure--left,
+    .bundles__figure--right {
+        top: 0;
+        bottom: 0;
+        width: auto;
+        height: 100%;
+    }
+
     .bundles__figure--left {
-        top: calc(-141 / 1920 * 100vw);
         left: 0;
-        width: min(29.5vw, 567px);
     }
 
     .bundles__figure--right {
-        top: calc(-80 / 1920 * 100vw);
         right: 0;
-        width: min(37.7vw, 723px);
     }
 }
 
-@media (max-width: 769px) {
+/* 770–1370px: the heading keeps its size while the section gets shorter, so
+   the figures step out past the page edges to leave it room */
+@media (min-width: 770px) and (max-width: 1370px) {
+    .bundles {
+        min-height: 784.5px;
+    }
+
     .bundles__figure--left {
-        width: min(44vw, 260px);
-        margin-left: -20px;
+        translate: -18% 0;
     }
 
     .bundles__figure--right {
-        width: min(58vw, 360px);
-        margin: 0 -20px 0 0;
+        translate: 22% 0;
+    }
+}
+
+/* 770–1025px: the section is taller than wide pictures allow, so the figures
+   get a fixed width and sit on its bottom (their tops fade out anyway) */
+@media (min-width: 770px) and (max-width: 1025px) {
+    .bundles__figure--left,
+    .bundles__figure--right {
+        top: auto;
+        width: 27vw;
+        height: auto;
+    }
+
+    .bundles__figure--left {
+        translate: -30% 0;
+    }
+
+    .bundles__figure--right {
+        translate: 30% 0;
+    }
+}
+
+/* Phones: both figures side by side under the text, on the page edges */
+@media (max-width: 769px) {
+    .bundles__figure--left {
+        width: min(46vw, 300px);
+        margin: 0;
+    }
+
+    .bundles__figure--right {
+        width: min(52vw, 340px);
+        margin: 0;
     }
 }
 

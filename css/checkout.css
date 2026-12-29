@@ -317,23 +317,22 @@
     transform: none;
 }
 
-/* Step 1: centred in the space between panel and summary, on the bottom edge */
-.checkout__figure--shipping {
-    bottom: 0;
+/* Both steps: the figure floats centred in the space between panel and summary.
+   Step 1 — the alien with the parcel (checkout-delivery.webp, 1389×1355);
+   step 2 — the robot with "Tap to pay" (checkout-tap-to-pay.webp, 1357×1305,
+   its bottom fades out in the file itself) */
+.checkout__figure--shipping,
+.checkout__figure--payment {
+    top: 190px;
     left: calc(var(--checkout-frame) + 597px + (100% - var(--checkout-frame) - 597px - 611px - var(--page-gutter)) / 2);
-    width: 594px;
+    width: 620px;
     translate: -50% 0;
     transform: translateY(40px) scale(.97);
 }
 
-/* Step 2: the parrot reaches in behind the panel (its wing shows through the
-   panel's bottom notch) with the bottle short of the summary */
 .checkout__figure--payment {
-    top: 66px;
-    left: 135px;
-    width: 1273px;
-    transform: translateX(60px) scale(.98);
-    transform-origin: 60% 30%;
+    top: 230px;
+    width: 640px;
 }
 
 /* --- Order summary ---------------------------------------------------------------

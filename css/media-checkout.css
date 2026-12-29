@@ -115,18 +115,18 @@
         outline-offset: 2.25px;
     }
 
-    .checkout__figure--shipping {
+    .checkout__figure--shipping,
+    .checkout__figure--payment {
+        top: 142.5px;
         left: calc(var(--checkout-frame) + 447.75px + (100% - var(--checkout-frame) - 447.75px - 458.25px - var(--page-gutter)) / 2);
-        width: 445.5px;
+        /* no wider than the gap between panel and summary, less 12px a side */
+        width: min(470px, calc(100% - var(--checkout-frame) - 447.75px - 458.25px - var(--page-gutter) - 24px));
         transform: translateY(30px) scale(.97);
     }
 
     .checkout__figure--payment {
-        top: 49.5px;
-        left: 101.25px;
-        width: 954.75px;
-        transform: translateX(45px) scale(.98);
-        transform-origin: 60% 30%;
+        top: 172.5px;
+        width: min(460px, calc(100% - var(--checkout-frame) - 447.75px - 458.25px - var(--page-gutter) - 24px));
     }
 
     .checkout-summary {
@@ -245,8 +245,8 @@
    ==========================================================================
    Written by hand (not generated) — keep it when regenerating the block
    above. The middle column gets too narrow for the step-1 figure, so the
-   summary drops to the bottom of the screen and the woman stands in the
-   space above it, over the summary's column. The parrot (step 2) is as is. */
+   summary drops to the bottom of the screen and the figures of both steps
+   stand in the space above it, over the summary's column. */
 @media (max-width: 1270px) {
     .checkout-summary {
         align-self: end;
@@ -255,11 +255,20 @@
         margin-top: 0;
     }
 
-    /* Centred on the summary's column (458.25px wide, figure 445.5px) */
-    .checkout__figure--shipping {
-        right: calc(var(--page-gutter) + (458.25px - 445.5px) / 2);
+    /* Centred on the summary's column (458.25px wide), above the summary */
+    .checkout__figure--shipping,
+    .checkout__figure--payment {
+        top: 90px;
+        right: var(--page-gutter);
         left: auto;
+        width: 458.25px;
         translate: none;
+    }
+
+    .checkout__figure--payment {
+        top: 120px;
+        right: calc(var(--page-gutter) + 9px);
+        width: 440px;
     }
 }
 
@@ -282,9 +291,19 @@
         margin: 49.5px 0 0 -20px;
     }
 
-    .checkout__figure--shipping {
-        top: 0px;
-        right: calc(var(--page-gutter) + (458.25px - 589.5px) / 2);
+    /* Over the summary's column, in the space above the summary */
+    .checkout__figure--shipping,
+    .checkout__figure--payment {
+        top: 40px;
+        right: auto;
+        left: calc(var(--checkout-frame) + 467.75px + (100% - var(--checkout-frame) - 467.75px - var(--page-gutter)) / 2);
+        width: 340px;
+        translate: -50% 0;
+    }
+
+    .checkout__figure--payment {
+        top: 60px;
+        width: 320px;
     }
 
 }
@@ -591,13 +610,10 @@
         display: block;
     }
 
-    .checkout__figure--shipping {
-        width: min(300px, 100%);
-        margin: 0 auto;
-    }
-
+    .checkout__figure--shipping,
     .checkout__figure--payment {
-        width: 100%;
+        width: min(360px, 100%);
+        margin: 0 auto;
     }
 
         .payment-options {
