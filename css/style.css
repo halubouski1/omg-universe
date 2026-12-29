@@ -267,7 +267,7 @@ ul {
     height: 100%;
     max-width: none;
     object-fit: cover;
-    object-position: center;
+    object-position: 50% 0; /* top-anchored: the head is never cut, only the bottom crops */
     opacity: 0;
     transition: opacity 1000ms ease-in-out;
 }
