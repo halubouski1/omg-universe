@@ -48,6 +48,8 @@
     }
 
     .hero__media::after {
+        --hero-h: max(var(--fixed-vh, 100vh), 525px);
+        right: calc(50% + var(--hero-h) / 2 - 361.5px * 1.207 - max(51.67%, var(--hero-h) * .775) - 30px);
         width: 361.5px;
         -webkit-backdrop-filter: blur(10.5px);
         backdrop-filter: blur(10.5px);

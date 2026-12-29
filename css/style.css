@@ -290,7 +290,12 @@ ul {
     position: absolute;
     z-index: 3;
     top: -50%;
-    right: 3%;
+    /* Kept clear of the face: the picture is top-anchored and scaled by
+       max(W/2400, H/1600), so the chin sits at x + y = W/2 + 1240 * scale;
+       the strip's left edge (45deg, width w) is moved just past that line.
+       1.207 = 0.5 + 0.707 (half width + the rotated edge offset). */
+    --hero-h: max(var(--fixed-vh, 100vh), 700px);
+    right: calc(50% + var(--hero-h) / 2 - 482px * 1.207 - max(51.67%, var(--hero-h) * .775) - 30px);
     width: 482px;
     height: 200%;
     background-color: rgba(8, 12, 8, .18);
