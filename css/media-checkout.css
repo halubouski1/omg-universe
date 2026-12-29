@@ -689,3 +689,83 @@
         font-size: 14px;
     }
 }
+/* ≤769px — the form stays a green card like the order summary below it
+   (client's request): same gradient and corners, the desktop light-on-dark
+   colours come back; sizes and spacing of the phone layout are kept */
+@media (max-width: 769px) {
+    .checkout-panel {
+        padding: 40px 24px 45px;
+        border-radius: 14px;
+        background: linear-gradient(72deg, #141414 30%, #278e1a 100%);
+        color: #fff;
+    }
+
+    .checkout-panel__title,
+    .checkout-form__legend,
+    .shipping-option__title,
+    .shipping-option__note,
+    .checkout-steps__item.is-active,
+    .checkout-steps__item.is-done .checkout-steps__button:hover {
+        color: #fff;
+    }
+
+    .checkout-steps__item {
+        color: rgba(255, 255, 255, .5);
+    }
+
+    .shipping-option {
+        border-bottom-color: rgba(255, 255, 255, .15);
+    }
+
+    .shipping-option__radio,
+    .shipping-option__input:checked + .shipping-option__radio,
+    .shipping-option:hover .shipping-option__radio {
+        border-color: #fff;
+    }
+
+    .shipping-option__radio::after {
+        background-color: #fff;
+    }
+
+    .shipping-option__input:focus-visible + .shipping-option__radio,
+    .checkout-check__input:focus-visible + .checkout-check__box {
+        outline-color: #fff;
+    }
+
+    .checkout-form__submit {
+        background-color: #fff;
+        color: #141414;
+    }
+
+    .checkout-form__submit:hover {
+        background-color: var(--checkout-accent);
+    }
+
+    .checkout-form__submit:focus-visible {
+        outline-color: #fff;
+    }
+
+    /* payment step */
+    .checkout-check__box,
+    .checkout-check:hover .checkout-check__box {
+        border-color: rgba(255, 255, 255, .8);
+    }
+
+    .checkout-check__input:checked + .checkout-check__box {
+        border-color: #fff;
+        background-color: transparent;
+    }
+
+    .checkout-check__box img {
+        filter: none;
+    }
+
+    .checkout-check__label {
+        color: rgba(255, 255, 255, .7);
+    }
+
+    .payment-logos img[src*="visa"],
+    .payment-logos img[src*="mastercard"] {
+        filter: none;
+    }
+}
