@@ -711,3 +711,46 @@
     filter: invert(1);
     transition: filter .45s ease;
 }
+
+/* Buttons: a light streak sweeps across every 3.2 s, and the button lifts on
+   hover (as on the course landing). The streak sits under the label. */
+main .btn {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    transition: background-color .3s ease, border-color .3s ease, color .3s ease, transform .25s ease, box-shadow .25s ease;
+}
+
+main .btn::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: -60%;
+    left: -35%;
+    width: 18%;
+    height: 220%;
+    transform: rotate(18deg);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .65), transparent);
+    animation: course-btn-shine 3.2s ease-in-out infinite;
+    pointer-events: none;
+}
+
+/* white button: a lime streak, a white one would not show */
+main .btn--light::after {
+    background: linear-gradient(90deg, transparent, rgba(133, 245, 95, .55), transparent);
+}
+
+main .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px rgba(16, 215, 98, .22);
+}
+
+@keyframes course-btn-shine {
+    0%, 18% { left: -35%; }
+    65%, 100% { left: 125%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    main .btn::after { display: none; }
+    main .btn:hover { transform: none; }
+}

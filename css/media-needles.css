@@ -1203,3 +1203,35 @@
         margin-top: 10px;
     }
 }
+
+/* Hero video. Laptops and tablets: the lying version, moved left so the
+   whole cartridge stays on screen. Phones: the upright version in the
+   picture row, half again taller than the row (the extra is studio grey,
+   faded out), its edges fading into the hero grey on every side */
+@media (max-width: 1270px) {
+    .needles-hero .needles-hero__video {
+        right: -60px;
+    }
+}
+
+@media (max-width: 769px) {
+    .needles-hero .needles-hero__video {
+        right: -40px;
+    }
+}
+
+@media (max-width: 570px) {
+    .needles-hero .needles-hero__video {
+        place-self: center;
+        width: auto;
+        height: 150%;
+        max-height: none;
+        margin: 0;
+        object-fit: contain;
+        background-color: transparent;
+        -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 78%, transparent 100%), linear-gradient(180deg, transparent 8%, #000 20%, #000 80%, transparent 92%);
+        -webkit-mask-composite: source-in;
+        mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 78%, transparent 100%), linear-gradient(180deg, transparent 8%, #000 20%, #000 80%, transparent 92%);
+        mask-composite: intersect;
+    }
+}

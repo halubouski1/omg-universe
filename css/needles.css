@@ -25,6 +25,20 @@
     pointer-events: none;
 }
 
+/* Video in place of the picture: a cartridge turning in a grey studio. The
+   hero takes the studio grey, and the video's edges fade into it */
+.needles-hero:has(.needles-hero__video) {
+    background: linear-gradient(180deg, #cacaca 0%, #d7d7d7 100%);
+}
+
+.needles-hero .needles-hero__video {
+    background-color: #d0d0d0;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 32%), linear-gradient(180deg, transparent 0%, #000 12%, #000 82%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 32%), linear-gradient(180deg, transparent 0%, #000 12%, #000 82%, transparent 100%);
+    mask-composite: intersect;
+}
+
 .needles-hero__content {
     position: relative;
     z-index: 1;

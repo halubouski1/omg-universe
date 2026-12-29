@@ -1074,3 +1074,76 @@
     font-weight: 400;
     color: #8a8c90;
 }
+
+/* --- Date of birth: the field in Account details, and the window that asks
+       for it in the account until it is given -------------------------------- */
+.acc input[type="date"],
+.acc-bday input[type="date"] {
+    width: 100%;
+    padding: 15px 16px;
+    border: 1px solid #dcdee2;
+    border-radius: 9px;
+    background-color: #fff;
+    color: #131312;
+    font: inherit;
+    font-size: 16px;
+}
+
+.acc-bday {
+    --acc-card: #fff;
+    --acc-ink: #131312;
+    --acc-muted: #7d7f82;
+    --acc-accent-dark: #3a8f26;
+    --acc-radius: 14px;
+
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background-color: rgba(19, 19, 18, .55);
+}
+
+.acc-bday__card {
+    width: min(440px, 100%);
+    color: var(--acc-ink);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .25);
+}
+
+.acc-bday__field label {
+    display: block;
+    margin: 22px 0 8px;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--acc-muted);
+}
+
+.acc-bday__actions {
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.acc-bday button[type="submit"]:not(.acc__link-btn) {
+    min-height: 50px;
+    padding: 0 28px;
+    border: 0;
+    border-radius: 10px;
+    background-color: var(--acc-ink);
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color .3s ease;
+}
+
+.acc-bday button[type="submit"]:not(.acc__link-btn):hover {
+    background-color: var(--acc-accent-dark);
+}
+
+@media (max-width: 570px) {
+    .acc-bday__card { padding: 28px 22px; }
+}
